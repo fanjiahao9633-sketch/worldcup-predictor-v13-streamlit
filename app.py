@@ -1,0 +1,436 @@
+from __future__ import annotations
+
+from pathlib import Path
+
+import pandas as pd
+import pydeck as pdk
+import streamlit as st
+
+from data_model import (
+    all_teams,
+    display_matches,
+    filter_matches,
+    format_percent,
+    load_data_bundle,
+    match_option,
+    probability_bar_data,
+    result_label,
+    risk_tier,
+    stadium_distribution,
+)
+
+
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "data"
+ASSET_DIR = BASE_DIR / "assets"
+
+
+st.set_page_config(
+    page_title="World Cup Predictor v1.3",
+    page_icon="⚽",
+    layout="wide",
+    initial_sidebar_state="expanded",
+)
+
+
+@st.cache_data(show_spinner=False)
+def get_data() -> object:
+    return load_data_bundle(DATA_DIR)
+
+
+def inject_style() -> None:
+    st.markdown(
+        """
+        <style>
+        .main .block-container {
+            padding-top: 1.6rem;
+            padding-bottom: 2rem;
+            max-width: 1320px;
+        }
+        h1, h2, h3 {
+            letter-spacing: 0;
+        }
+        .hero {
+            border-left: 5px solid #0f766e;
+            padding: 0.25rem 0 0.25rem 1rem;
+            margin-bottom: 1rem;
+        }
+        .hero h1 {
+            font-size: 2rem;
+            margin-bottom: 0.25rem;
+        }
+        .hero p {
+            color: #475569;
+            font-size: 1rem;
+            margin: 0;
+        }
+        .metric-row {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.75rem;
+            margin: 0.7rem 0 1rem 0;
+        }
+        .metric-tile {
+            border: 1px solid #dbe4ea;
+            border-radius: 8px;
+            padding: 0.85rem 0.95rem;
+            background: #f8fafc;
+        }
+        .metric-label {
+            color: #64748b;
+            font-size: 0.82rem;
+            margin-bottom: 0.25rem;
+        }
+        .metric-value {
+            color: #0f172a;
+            font-size: 1.35rem;
+            font-weight: 700;
+        }
+        .note {
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 900px) {
+            .metric-row {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+        @media (max-width: 560px) {
+            .metric-row {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 1.55rem;
+            }
+        }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
+def metric_tiles(items: list[tuple[str, str]]) -> None:
+    tiles = "".join(
+        f"<div class='metric-tile'><div class='metric-label'>{label}</div><div class='metric-value'>{value}</div></div>"
+        for label, value in items
+    )
+    st.markdown(f"<div class='metric-row'>{tiles}</div>", unsafe_allow_html=True)
+
+
+def page_header() -> None:
+    st.markdown(
+        """
+        <div class="hero">
+            <h1>World Cup Predictor v1.3 环境增强交互版</h1>
+            <p>基于 v1.2 融合结果叠加比赛地环境、天气、旅途和休息因素，展示 2026 世界杯小组赛与锦标赛模拟结果。</p>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
+def show_overview(data) -> None:
+    matches = data.matches
+    stadiums = stadium_distribution(matches)
+    top_champion = data.champions.iloc[0]
+    high_risk_count = int((data.upset_risks["upset_risk_score"] >= 0.42).sum())
+    biggest_change = data.probability_changes.iloc[0]
+    draw_leader = matches.sort_values("P_Draw_v13_env", ascending=False).iloc[0]
+    metric_tiles(
+        [
+            ("小组赛比赛", f"{len(matches)} 场"),
+            ("承办场馆", f"{len(stadiums)} 座"),
+            ("最高夺冠概率", f"{top_champion['team']} {format_percent(top_champion['P_Champion'])}"),
+            ("高爆冷风险", f"{high_risk_count} 场"),
+        ]
+    )
+
+    left, right = st.columns([1.05, 1])
+    with left:
+        st.subheader("冠军概率前十")
+        chart_data = data.champions.head(10).set_index("team")["P_Champion"]
+        st.bar_chart(chart_data, height=330)
+    with right:
+        st.subheader("美加墨 16 座承办场馆")
+        view_state = pdk.ViewState(latitude=39.8, longitude=-98.5, zoom=2.25, pitch=25, bearing=0)
+        scatter_layer = pdk.Layer(
+            "ScatterplotLayer",
+            data=stadiums,
+            get_position="[longitude, latitude]",
+            get_radius="marker_radius",
+            get_fill_color="color",
+            get_line_color=[255, 255, 255, 230],
+            line_width_min_pixels=1.5,
+            stroked=True,
+            filled=True,
+            pickable=True,
+            opacity=0.88,
+        )
+        text_layer = pdk.Layer(
+            "TextLayer",
+            data=stadiums,
+            get_position="[longitude, latitude]",
+            get_text="map_label",
+            get_size=13,
+            get_color=[15, 23, 42, 235],
+            get_angle=0,
+            get_text_anchor='"middle"',
+            get_alignment_baseline='"bottom"',
+            get_pixel_offset=[0, -14],
+            pickable=False,
+        )
+        tooltip = {
+            "html": (
+                "<b>{stadium}</b><br/>"
+                "{city}, {country}<br/>"
+                "承办小组赛：{match_count} 场<br/>"
+                "海拔：{altitude_m} m"
+            ),
+            "style": {
+                "backgroundColor": "#0f172a",
+                "color": "white",
+                "fontSize": "12px",
+                "borderRadius": "6px",
+                "padding": "8px",
+            },
+        }
+        deck = pdk.Deck(
+            layers=[scatter_layer, text_layer],
+            initial_view_state=view_state,
+            map_style="light",
+            tooltip=tooltip,
+        )
+        st.pydeck_chart(deck, use_container_width=True, height=350)
+        st.caption("蓝色：美国；红色：加拿大；绿色：墨西哥。点越大表示承办小组赛场次越多。")
+
+    st.subheader("v1.3 重点信号")
+    signals = pd.DataFrame(
+        [
+            {
+                "类型": "最大概率变化",
+                "比赛": f"{biggest_change['home_team']} vs {biggest_change['away_team']}",
+                "数值": format_percent(biggest_change["max_abs_probability_change"]),
+                "说明": biggest_change["environment_adjustment_reason"],
+            },
+            {
+                "类型": "最高平局概率",
+                "比赛": f"{draw_leader['home_team']} vs {draw_leader['away_team']}",
+                "数值": format_percent(draw_leader["P_Draw_v13_env"]),
+                "说明": draw_leader["environment_adjustment_reason"],
+            },
+            {
+                "类型": "最高爆冷风险",
+                "比赛": f"{data.upset_risks.iloc[0]['home_team']} vs {data.upset_risks.iloc[0]['away_team']}",
+                "数值": f"{data.upset_risks.iloc[0]['upset_risk_score']:.3f}",
+                "说明": data.upset_risks.iloc[0]["reason"],
+            },
+        ]
+    )
+    st.dataframe(signals, hide_index=True, use_container_width=True)
+
+
+def show_matches(data) -> None:
+    matches = data.matches
+    groups = ["全部"] + sorted(matches["group"].dropna().astype(str).unique().tolist())
+    teams = ["全部"] + all_teams(matches)
+    confidence_levels = ["全部"] + sorted(matches["confidence_level_v13_env"].dropna().astype(str).unique().tolist())
+
+    col_group, col_team, col_conf = st.columns(3)
+    with col_group:
+        group = st.selectbox("小组", groups)
+    with col_team:
+        team = st.selectbox("球队", teams)
+    with col_conf:
+        confidence = st.selectbox("置信度", confidence_levels)
+
+    filtered = filter_matches(matches, group=group, team=team, confidence=confidence)
+    st.dataframe(display_matches(filtered), hide_index=True, use_container_width=True, height=360)
+
+    if filtered.empty:
+        st.warning("当前筛选条件下没有比赛。")
+        return
+
+    option_lookup = {match_option(row): idx for idx, row in filtered.iterrows()}
+    selected = st.selectbox("比赛详情", list(option_lookup.keys()))
+    row = filtered.loc[option_lookup[selected]]
+    st.subheader(f"{row['home_team']} vs {row['away_team']}")
+    metric_tiles(
+        [
+            ("v1.3 判断", result_label(row["predicted_result_v13_env"])),
+            ("主胜", format_percent(row["P_HomeWin_v13_env"])),
+            ("平局", format_percent(row["P_Draw_v13_env"])),
+            ("客胜", format_percent(row["P_AwayWin_v13_env"])),
+        ]
+    )
+
+    chart_col, info_col = st.columns([1, 1])
+    with chart_col:
+        st.caption("v1.2 与 v1.3 环境增强概率对比")
+        st.bar_chart(probability_bar_data(row), height=320)
+    with info_col:
+        details = pd.DataFrame(
+            [
+                ("最可能比分", row["most_likely_score"]),
+                ("预期总进球", f"{row['expected_total_goals']:.2f}"),
+                ("小于 2.5 球", format_percent(row["P_Under_2_5"])),
+                ("场馆", row["venue"]),
+                ("天气压力", row["hist5_weather_stress_class"]),
+                ("体感热指数", f"{row['hist5_estimated_heat_index_c']:.1f}°C"),
+                ("海拔", f"{row['altitude_m']:.0f} m"),
+                ("环境修正", row["environment_adjustment_reason"]),
+            ],
+            columns=["指标", "值"],
+        )
+        st.dataframe(details, hide_index=True, use_container_width=True, height=320)
+
+
+def show_risks(data) -> None:
+    st.subheader("环境爆冷风险榜")
+    risk_table = data.upset_risks.copy()
+    risk_table["风险等级"] = risk_table["upset_risk_score"].map(risk_tier)
+    risk_table["平局概率"] = risk_table["P_Draw_v13_env"].map(format_percent)
+    risk_table["弱势方环境胜率"] = risk_table["underdog_env_win_prob"].map(format_percent)
+    st.dataframe(
+        risk_table[
+            [
+                "match_id",
+                "group",
+                "home_team",
+                "away_team",
+                "venue",
+                "风险等级",
+                "upset_risk_score",
+                "弱势方环境胜率",
+                "平局概率",
+                "hist5_weather_stress_class",
+                "reason",
+            ]
+        ].rename(
+            columns={
+                "match_id": "场次",
+                "group": "小组",
+                "home_team": "主队",
+                "away_team": "客队",
+                "venue": "场馆",
+                "upset_risk_score": "风险分",
+                "hist5_weather_stress_class": "天气压力",
+                "reason": "原因",
+            }
+        ),
+        hide_index=True,
+        use_container_width=True,
+        height=470,
+    )
+
+    image_path = ASSET_DIR / "11_环境爆冷风险前20.png"
+    if image_path.exists():
+        st.image(str(image_path), use_container_width=True)
+
+
+def show_tournament(data) -> None:
+    tab_champion, tab_stage, tab_delta = st.tabs(["冠军概率", "阶段晋级", "版本变化"])
+    with tab_champion:
+        st.bar_chart(data.champions.head(20).set_index("team")["P_Champion"], height=420)
+        champion_table = data.champions.copy()
+        champion_table["P_Champion"] = champion_table["P_Champion"].map(format_percent)
+        st.dataframe(
+            champion_table.rename(columns={"team": "球队", "group": "小组", "P_Champion": "夺冠概率"}),
+            hide_index=True,
+            use_container_width=True,
+        )
+    with tab_stage:
+        stage = data.stage_probabilities.copy()
+        for column in ["P_R32", "P_R16", "P_QF", "P_SF", "P_Final", "P_Champion", "P_ThirdPlace"]:
+            stage[column] = stage[column].map(format_percent)
+        st.dataframe(
+            stage.rename(
+                columns={
+                    "team": "球队",
+                    "group": "小组",
+                    "P_R32": "32强",
+                    "P_R16": "16强",
+                    "P_QF": "八强",
+                    "P_SF": "四强",
+                    "P_Final": "决赛",
+                    "P_Champion": "冠军",
+                    "P_ThirdPlace": "季军",
+                }
+            ),
+            hide_index=True,
+            use_container_width=True,
+            height=500,
+        )
+    with tab_delta:
+        delta = data.champion_changes.copy()
+        for column in ["P_Champion_v13_env", "P_Champion_exp15_base", "delta_P_Champion"]:
+            delta[column] = delta[column].map(format_percent)
+        st.dataframe(
+            delta[
+                ["team", "group", "P_Champion_v13_env", "P_Champion_exp15_base", "delta_P_Champion"]
+            ].rename(
+                columns={
+                    "team": "球队",
+                    "group": "小组",
+                    "P_Champion_v13_env": "v1.3夺冠",
+                    "P_Champion_exp15_base": "前版夺冠",
+                    "delta_P_Champion": "变化",
+                }
+            ),
+            hide_index=True,
+            use_container_width=True,
+            height=500,
+        )
+
+
+def show_data_notes(data) -> None:
+    st.subheader("发布包内容")
+    files = pd.DataFrame(
+        [
+            ("小组赛环境修正预测", "group_stage_v1_3_environment_adjusted_predictions.csv", len(data.matches)),
+            ("冠军概率", "champion_probabilities_v1_3_environment.csv", len(data.champions)),
+            ("阶段晋级概率", "team_stage_probabilities_v1_3_environment.csv", len(data.stage_probabilities)),
+            ("环境爆冷风险", "top20_environment_upset_risk_matches.csv", len(data.upset_risks)),
+            ("概率变化最大比赛", "top20_matches_largest_probability_change.csv", len(data.probability_changes)),
+            ("冠军概率版本变化", "champion_probability_change_vs_exp15.csv", len(data.champion_changes)),
+        ],
+        columns=["内容", "文件", "行数"],
+    )
+    st.dataframe(files, hide_index=True, use_container_width=True)
+    st.markdown(
+        """
+        <p class="note">
+        v1.3 是环境因素增强展示版：它在 v1.2 融合小组赛概率基础上加入环境、天气、旅途和休息修正。
+        本发布包不包含完整训练数据库，也不覆盖冻结的 v1.0 基础模型文件。
+        </p>
+        """,
+        unsafe_allow_html=True,
+    )
+
+
+def main() -> None:
+    inject_style()
+    data = get_data()
+    page_header()
+
+    view = st.sidebar.radio(
+        "视图",
+        ["总览", "小组赛", "爆冷风险", "冠军与晋级", "数据说明"],
+        label_visibility="collapsed",
+    )
+    st.sidebar.markdown("**版本**  \nWorld Cup Predictor v1.3")
+    st.sidebar.markdown("**数据日期**  \n2026-06-03")
+
+    if view == "总览":
+        show_overview(data)
+    elif view == "小组赛":
+        show_matches(data)
+    elif view == "爆冷风险":
+        show_risks(data)
+    elif view == "冠军与晋级":
+        show_tournament(data)
+    else:
+        show_data_notes(data)
+
+
+if __name__ == "__main__":
+    main()
