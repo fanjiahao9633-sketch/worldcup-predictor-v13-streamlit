@@ -40,6 +40,8 @@ http://localhost:8501
 - `data/top20_environment_upset_risk_matches.csv`
 - `data/top20_matches_largest_probability_change.csv`
 - `data/champion_probability_change_vs_exp15.csv`
+- `data/group_stage_score_distribution_long.csv`
+- `data/group_stage_score_distribution_top10.csv`
 - `assets/*.png`
 
 本发布包不包含完整训练数据库，也不包含冻结基础模型文件。

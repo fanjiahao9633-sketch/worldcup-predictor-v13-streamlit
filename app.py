@@ -117,6 +117,70 @@ def metric_tiles(items: list[tuple[str, str]]) -> None:
     st.markdown(f"<div class='metric-row'>{tiles}</div>", unsafe_allow_html=True)
 
 
+def build_score_pie_data(score_distributions: pd.DataFrame, match_id: int, top_n: int = 8) -> pd.DataFrame:
+    match_scores = score_distributions[score_distributions["match_id"].astype(int) == int(match_id)].copy()
+    if match_scores.empty:
+        return pd.DataFrame(columns=["score", "probability", "probability_pct"])
+    match_scores["probability"] = pd.to_numeric(match_scores["probability"], errors="coerce").fillna(0.0)
+    match_scores = match_scores.sort_values("probability", ascending=False).reset_index(drop=True)
+    pie_data = match_scores.head(top_n)[["score", "probability"]].copy()
+    remainder = float(match_scores.iloc[top_n:]["probability"].sum())
+    if remainder > 0:
+        pie_data = pd.concat(
+            [pie_data, pd.DataFrame([{"score": "Other scores", "probability": remainder}])],
+            ignore_index=True,
+        )
+    pie_data["probability_pct"] = pie_data["probability"].map(format_percent)
+    return pie_data
+
+
+def show_score_distribution(data, match_id: int) -> None:
+    pie_data = build_score_pie_data(data.score_distributions, match_id=match_id, top_n=8)
+    if pie_data.empty:
+        st.info("暂无该场比赛的比分概率分布数据。")
+        return
+
+    st.subheader("比分概率分布")
+    chart_col, table_col = st.columns([1.15, 1])
+    with chart_col:
+        st.vega_lite_chart(
+            pie_data,
+            {
+                "mark": {"type": "arc", "innerRadius": 58, "tooltip": True},
+                "encoding": {
+                    "theta": {"field": "probability", "type": "quantitative", "stack": True},
+                    "color": {
+                        "field": "score",
+                        "type": "nominal",
+                        "legend": {"title": "比分", "orient": "right"},
+                    },
+                    "tooltip": [
+                        {"field": "score", "type": "nominal", "title": "比分"},
+                        {"field": "probability_pct", "type": "nominal", "title": "概率"},
+                    ],
+                },
+                "view": {"stroke": None},
+                "height": 330,
+            },
+            use_container_width=True,
+        )
+    with table_col:
+        score_table = pie_data.copy()
+        score_table["probability"] = score_table["probability"].map(lambda value: f"{float(value) * 100:.2f}%")
+        st.dataframe(
+            score_table.rename(
+                columns={
+                    "score": "比分",
+                    "probability": "概率",
+                    "probability_pct": "概率标签",
+                }
+            )[["比分", "概率"]],
+            hide_index=True,
+            use_container_width=True,
+            height=330,
+        )
+
+
 def page_header() -> None:
     st.markdown(
         """
@@ -283,6 +347,8 @@ def show_matches(data) -> None:
         )
         st.dataframe(details, hide_index=True, use_container_width=True, height=320)
 
+    show_score_distribution(data, int(row["match_id"]))
+
 
 def show_risks(data) -> None:
     st.subheader("环境爆冷风险榜")
@@ -392,6 +458,7 @@ def show_data_notes(data) -> None:
             ("环境爆冷风险", "top20_environment_upset_risk_matches.csv", len(data.upset_risks)),
             ("概率变化最大比赛", "top20_matches_largest_probability_change.csv", len(data.probability_changes)),
             ("冠军概率版本变化", "champion_probability_change_vs_exp15.csv", len(data.champion_changes)),
+            ("小组赛比分概率分布", "group_stage_score_distribution_long.csv", len(data.score_distributions)),
         ],
         columns=["内容", "文件", "行数"],
     )

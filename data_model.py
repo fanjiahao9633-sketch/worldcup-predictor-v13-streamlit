@@ -12,6 +12,7 @@ STAGES_FILE = "team_stage_probabilities_v1_3_environment.csv"
 UPSET_RISKS_FILE = "top20_environment_upset_risk_matches.csv"
 PROBABILITY_CHANGES_FILE = "top20_matches_largest_probability_change.csv"
 CHAMPION_CHANGES_FILE = "champion_probability_change_vs_exp15.csv"
+SCORE_DISTRIBUTIONS_FILE = "group_stage_score_distribution_long.csv"
 
 
 @dataclass(frozen=True)
@@ -22,6 +23,7 @@ class DataBundle:
     upset_risks: pd.DataFrame
     probability_changes: pd.DataFrame
     champion_changes: pd.DataFrame
+    score_distributions: pd.DataFrame
 
 
 def _read_csv(data_dir: Path, file_name: str) -> pd.DataFrame:
@@ -44,6 +46,10 @@ def load_data_bundle(data_dir: Path) -> DataBundle:
         "delta_P_Champion",
         ascending=False,
     ).reset_index(drop=True)
+    score_distributions = _read_csv(data_dir, SCORE_DISTRIBUTIONS_FILE).sort_values(
+        ["match_id", "probability"],
+        ascending=[True, False],
+    ).reset_index(drop=True)
     return DataBundle(
         matches=matches,
         champions=champions,
@@ -51,6 +57,7 @@ def load_data_bundle(data_dir: Path) -> DataBundle:
         upset_risks=upset_risks,
         probability_changes=probability_changes,
         champion_changes=champion_changes,
+        score_distributions=score_distributions,
     )
 
 
@@ -59,6 +66,26 @@ def format_percent(value: object, digits: int = 2) -> str:
     if pd.isna(number):
         return "-"
     return f"{float(number) * 100:.{digits}f}%"
+
+
+def score_pie_data(score_distributions: pd.DataFrame, match_id: int, top_n: int = 8) -> pd.DataFrame:
+    match_scores = score_distributions[score_distributions["match_id"].astype(int) == int(match_id)].copy()
+    if match_scores.empty:
+        return pd.DataFrame(columns=["score", "probability", "probability_pct"])
+    match_scores["probability"] = pd.to_numeric(match_scores["probability"], errors="coerce").fillna(0.0)
+    match_scores = match_scores.sort_values("probability", ascending=False).reset_index(drop=True)
+    top_scores = match_scores.head(top_n)[["score", "probability"]].copy()
+    remainder = float(match_scores.iloc[top_n:]["probability"].sum())
+    if remainder > 0:
+        top_scores = pd.concat(
+            [
+                top_scores,
+                pd.DataFrame([{"score": "Other scores", "probability": remainder}]),
+            ],
+            ignore_index=True,
+        )
+    top_scores["probability_pct"] = top_scores["probability"].map(format_percent)
+    return top_scores
 
 
 def result_label(value: object) -> str:

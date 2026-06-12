@@ -1,0 +1,721 @@
+﻿match_id,group,date,home_team,away_team,venue,rank,score,home_goals,away_goals,probability,probability_pct
+1,A,2026-06-11,Mexico,South Africa,"Estadio Azteca, Mexico City",1,2-0,2,0,0.14914159,14.91%
+1,A,2026-06-11,Mexico,South Africa,"Estadio Azteca, Mexico City",2,1-0,1,0,0.14046424,14.05%
+1,A,2026-06-11,Mexico,South Africa,"Estadio Azteca, Mexico City",3,3-0,3,0,0.09926651,9.93%
+1,A,2026-06-11,Mexico,South Africa,"Estadio Azteca, Mexico City",4,1-1,1,1,0.09811516,9.81%
+1,A,2026-06-11,Mexico,South Africa,"Estadio Azteca, Mexico City",5,2-1,2,1,0.08905097,8.91%
+1,A,2026-06-11,Mexico,South Africa,"Estadio Azteca, Mexico City",6,0-0,0,0,0.08373276,8.37%
+1,A,2026-06-11,Mexico,South Africa,"Estadio Azteca, Mexico City",7,3-1,3,1,0.05927106,5.93%
+1,A,2026-06-11,Mexico,South Africa,"Estadio Azteca, Mexico City",8,4-0,4,0,0.04955278,4.96%
+1,A,2026-06-11,Mexico,South Africa,"Estadio Azteca, Mexico City",9,0-1,0,1,0.03575067,3.58%
+1,A,2026-06-11,Mexico,South Africa,"Estadio Azteca, Mexico City",10,4-1,4,1,0.02958748,2.96%
+2,A,2026-06-11,South Korea,Czechia,"Estadio Akron, Zapopan",1,1-1,1,1,0.14451416,14.45%
+2,A,2026-06-11,South Korea,Czechia,"Estadio Akron, Zapopan",2,1-0,1,0,0.1242356,12.42%
+2,A,2026-06-11,South Korea,Czechia,"Estadio Akron, Zapopan",3,0-0,0,0,0.12221555,12.22%
+2,A,2026-06-11,South Korea,Czechia,"Estadio Akron, Zapopan",4,0-1,0,1,0.09117868,9.12%
+2,A,2026-06-11,South Korea,Czechia,"Estadio Akron, Zapopan",5,2-0,2,0,0.08650428,8.65%
+2,A,2026-06-11,South Korea,Czechia,"Estadio Akron, Zapopan",6,2-1,2,1,0.08272812,8.27%
+2,A,2026-06-11,South Korea,Czechia,"Estadio Akron, Zapopan",7,1-2,1,2,0.06282077,6.28%
+2,A,2026-06-11,South Korea,Czechia,"Estadio Akron, Zapopan",8,0-2,0,2,0.04988131,4.99%
+2,A,2026-06-11,South Korea,Czechia,"Estadio Akron, Zapopan",9,2-2,2,2,0.0395584,3.96%
+2,A,2026-06-11,South Korea,Czechia,"Estadio Akron, Zapopan",10,3-0,3,0,0.03631464,3.63%
+3,B,2026-06-12,Canada,Bosnia and Herzegovina,"BMO Field, Toronto",1,1-0,1,0,0.14339,14.34%
+3,B,2026-06-12,Canada,Bosnia and Herzegovina,"BMO Field, Toronto",2,2-0,2,0,0.13038131,13.04%
+3,B,2026-06-12,Canada,Bosnia and Herzegovina,"BMO Field, Toronto",3,1-1,1,1,0.11946351,11.95%
+3,B,2026-06-12,Canada,Bosnia and Herzegovina,"BMO Field, Toronto",4,0-0,0,0,0.10210484,10.21%
+3,B,2026-06-12,Canada,Bosnia and Herzegovina,"BMO Field, Toronto",5,2-1,2,1,0.09179771,9.18%
+3,B,2026-06-12,Canada,Bosnia and Herzegovina,"BMO Field, Toronto",6,3-0,3,0,0.07347056,7.35%
+3,B,2026-06-12,Canada,Bosnia and Herzegovina,"BMO Field, Toronto",7,0-1,0,1,0.05338231,5.34%
+3,B,2026-06-12,Canada,Bosnia and Herzegovina,"BMO Field, Toronto",8,3-1,3,1,0.0517285,5.17%
+3,B,2026-06-12,Canada,Bosnia and Herzegovina,"BMO Field, Toronto",9,1-2,1,2,0.03823218,3.82%
+3,B,2026-06-12,Canada,Bosnia and Herzegovina,"BMO Field, Toronto",10,2-2,2,2,0.03231606,3.23%
+4,D,2026-06-12,United States,Paraguay,"SoFi Stadium, Inglewood",1,1-1,1,1,0.14661754,14.66%
+4,D,2026-06-12,United States,Paraguay,"SoFi Stadium, Inglewood",2,0-0,0,0,0.12417285,12.42%
+4,D,2026-06-12,United States,Paraguay,"SoFi Stadium, Inglewood",3,0-1,0,1,0.11795793,11.80%
+4,D,2026-06-12,United States,Paraguay,"SoFi Stadium, Inglewood",4,1-0,1,0,0.09920528,9.92%
+4,D,2026-06-12,United States,Paraguay,"SoFi Stadium, Inglewood",5,1-2,1,2,0.07893546,7.89%
+4,D,2026-06-12,United States,Paraguay,"SoFi Stadium, Inglewood",6,0-2,0,2,0.07774993,7.77%
+4,D,2026-06-12,United States,Paraguay,"SoFi Stadium, Inglewood",7,2-1,2,1,0.06766053,6.77%
+4,D,2026-06-12,United States,Paraguay,"SoFi Stadium, Inglewood",8,2-0,2,0,0.05712504,5.71%
+4,D,2026-06-12,United States,Paraguay,"SoFi Stadium, Inglewood",9,2-2,2,2,0.04006954,4.01%
+4,D,2026-06-12,United States,Paraguay,"SoFi Stadium, Inglewood",10,1-3,1,3,0.03116448,3.12%
+5,C,2026-06-13,Haiti,Scotland,"MetLife Stadium, East Rutherford",1,0-1,0,1,0.13751348,13.75%
+5,C,2026-06-13,Haiti,Scotland,"MetLife Stadium, East Rutherford",2,1-1,1,1,0.12456471,12.46%
+5,C,2026-06-13,Haiti,Scotland,"MetLife Stadium, East Rutherford",3,0-2,0,2,0.12186871,12.19%
+5,C,2026-06-13,Haiti,Scotland,"MetLife Stadium, East Rutherford",4,0-0,0,0,0.10221128,10.22%
+5,C,2026-06-13,Haiti,Scotland,"MetLife Stadium, East Rutherford",5,1-2,1,2,0.09272184,9.27%
+5,C,2026-06-13,Haiti,Scotland,"MetLife Stadium, East Rutherford",6,0-3,0,3,0.06652436,6.65%
+5,C,2026-06-13,Haiti,Scotland,"MetLife Stadium, East Rutherford",7,1-0,1,0,0.057826,5.78%
+5,C,2026-06-13,Haiti,Scotland,"MetLife Stadium, East Rutherford",8,1-3,1,3,0.05061398,5.06%
+5,C,2026-06-13,Haiti,Scotland,"MetLife Stadium, East Rutherford",9,2-1,2,1,0.04307866,4.31%
+5,C,2026-06-13,Haiti,Scotland,"MetLife Stadium, East Rutherford",10,2-2,2,2,0.03527296,3.53%
+6,D,2026-06-13,Australia,Turkiye,"BC Place, Vancouver",1,1-1,1,1,0.14581186,14.58%
+6,D,2026-06-13,Australia,Turkiye,"BC Place, Vancouver",2,0-0,0,0,0.12085201,12.09%
+6,D,2026-06-13,Australia,Turkiye,"BC Place, Vancouver",3,0-1,0,1,0.11776193,11.78%
+6,D,2026-06-13,Australia,Turkiye,"BC Place, Vancouver",4,1-0,1,0,0.09560438,9.56%
+6,D,2026-06-13,Australia,Turkiye,"BC Place, Vancouver",5,1-2,1,2,0.08070529,8.07%
+6,D,2026-06-13,Australia,Turkiye,"BC Place, Vancouver",6,0-2,0,2,0.07976848,7.98%
+6,D,2026-06-13,Australia,Turkiye,"BC Place, Vancouver",7,2-1,2,1,0.0670565,6.71%
+6,D,2026-06-13,Australia,Turkiye,"BC Place, Vancouver",8,2-0,2,0,0.05506924,5.51%
+6,D,2026-06-13,Australia,Turkiye,"BC Place, Vancouver",9,2-2,2,2,0.04082655,4.08%
+6,D,2026-06-13,Australia,Turkiye,"BC Place, Vancouver",10,1-3,1,3,0.03275764,3.28%
+7,C,2026-06-13,Brazil,Morocco,"Gillette Stadium, Foxborough",1,1-0,1,0,0.13652749,13.65%
+7,C,2026-06-13,Brazil,Morocco,"Gillette Stadium, Foxborough",2,1-1,1,1,0.1303458,13.03%
+7,C,2026-06-13,Brazil,Morocco,"Gillette Stadium, Foxborough",3,2-0,2,0,0.11454024,11.45%
+7,C,2026-06-13,Brazil,Morocco,"Gillette Stadium, Foxborough",4,0-0,0,0,0.10795455,10.80%
+7,C,2026-06-13,Brazil,Morocco,"Gillette Stadium, Foxborough",5,2-1,2,1,0.09147355,9.15%
+7,C,2026-06-13,Brazil,Morocco,"Gillette Stadium, Foxborough",6,0-1,0,1,0.06490122,6.49%
+7,C,2026-06-13,Brazil,Morocco,"Gillette Stadium, Foxborough",7,3-0,3,0,0.0589465,5.89%
+7,C,2026-06-13,Brazil,Morocco,"Gillette Stadium, Foxborough",8,1-2,1,2,0.04731641,4.73%
+7,C,2026-06-13,Brazil,Morocco,"Gillette Stadium, Foxborough",9,3-1,3,1,0.04707556,4.71%
+7,C,2026-06-13,Brazil,Morocco,"Gillette Stadium, Foxborough",10,2-2,2,2,0.03652608,3.65%
+8,B,2026-06-13,Qatar,Switzerland,"Levi's Stadium, Santa Clara",1,0-2,0,2,0.15777703,15.78%
+8,B,2026-06-13,Qatar,Switzerland,"Levi's Stadium, Santa Clara",2,0-1,0,1,0.14202027,14.20%
+8,B,2026-06-13,Qatar,Switzerland,"Levi's Stadium, Santa Clara",3,0-3,0,3,0.11055979,11.06%
+8,B,2026-06-13,Qatar,Switzerland,"Levi's Stadium, Santa Clara",4,1-1,1,1,0.08894702,8.89%
+8,B,2026-06-13,Qatar,Switzerland,"Levi's Stadium, Santa Clara",5,1-2,1,2,0.08499304,8.50%
+8,B,2026-06-13,Qatar,Switzerland,"Levi's Stadium, Santa Clara",6,0-0,0,0,0.0794904,7.95%
+8,B,2026-06-13,Qatar,Switzerland,"Levi's Stadium, Santa Clara",7,1-3,1,3,0.05955755,5.96%
+8,B,2026-06-13,Qatar,Switzerland,"Levi's Stadium, Santa Clara",8,0-4,0,4,0.05810478,5.81%
+8,B,2026-06-13,Qatar,Switzerland,"Levi's Stadium, Santa Clara",9,1-4,1,4,0.03130052,3.13%
+8,B,2026-06-13,Qatar,Switzerland,"Levi's Stadium, Santa Clara",10,1-0,1,0,0.03037876,3.04%
+9,E,2026-06-14,Ivory Coast,Ecuador,"Lincoln Financial Field, Philadelphia",1,0-1,0,1,0.13555035,13.56%
+9,E,2026-06-14,Ivory Coast,Ecuador,"Lincoln Financial Field, Philadelphia",2,1-1,1,1,0.12783362,12.78%
+9,E,2026-06-14,Ivory Coast,Ecuador,"Lincoln Financial Field, Philadelphia",3,0-2,0,2,0.11710141,11.71%
+9,E,2026-06-14,Ivory Coast,Ecuador,"Lincoln Financial Field, Philadelphia",4,0-0,0,0,0.10410295,10.41%
+9,E,2026-06-14,Ivory Coast,Ecuador,"Lincoln Financial Field, Philadelphia",5,1-2,1,2,0.0924678,9.25%
+9,E,2026-06-14,Ivory Coast,Ecuador,"Lincoln Financial Field, Philadelphia",6,0-3,0,3,0.06211679,6.21%
+9,E,2026-06-14,Ivory Coast,Ecuador,"Lincoln Financial Field, Philadelphia",7,1-0,1,0,0.0614059,6.14%
+9,E,2026-06-14,Ivory Coast,Ecuador,"Lincoln Financial Field, Philadelphia",8,1-3,1,3,0.04904982,4.90%
+9,E,2026-06-14,Ivory Coast,Ecuador,"Lincoln Financial Field, Philadelphia",9,2-1,2,1,0.0458829,4.59%
+9,E,2026-06-14,Ivory Coast,Ecuador,"Lincoln Financial Field, Philadelphia",10,2-2,2,2,0.03650808,3.65%
+10,E,2026-06-14,Germany,Curacao,"NRG Stadium, Houston",1,2-0,2,0,0.1593213,15.93%
+10,E,2026-06-14,Germany,Curacao,"NRG Stadium, Houston",2,3-0,3,0,0.1371459,13.71%
+10,E,2026-06-14,Germany,Curacao,"NRG Stadium, Houston",3,1-0,1,0,0.11766474,11.77%
+10,E,2026-06-14,Germany,Curacao,"NRG Stadium, Houston",4,4-0,4,0,0.08854277,8.85%
+10,E,2026-06-14,Germany,Curacao,"NRG Stadium, Houston",5,2-1,2,1,0.07390226,7.39%
+10,E,2026-06-14,Germany,Curacao,"NRG Stadium, Houston",6,3-1,3,1,0.06361606,6.36%
+10,E,2026-06-14,Germany,Curacao,"NRG Stadium, Houston",7,1-1,1,1,0.06295789,6.30%
+10,E,2026-06-14,Germany,Curacao,"NRG Stadium, Houston",8,0-0,0,0,0.05350313,5.35%
+10,E,2026-06-14,Germany,Curacao,"NRG Stadium, Houston",9,5-0,5,0,0.04573128,4.57%
+10,E,2026-06-14,Germany,Curacao,"NRG Stadium, Houston",10,4-1,4,1,0.04107116,4.11%
+11,F,2026-06-14,Netherlands,Japan,"AT&T Stadium, Arlington",1,1-1,1,1,0.1431487,14.31%
+11,F,2026-06-14,Netherlands,Japan,"AT&T Stadium, Arlington",2,1-0,1,0,0.12432983,12.43%
+11,F,2026-06-14,Netherlands,Japan,"AT&T Stadium, Arlington",3,0-0,0,0,0.11859549,11.86%
+11,F,2026-06-14,Netherlands,Japan,"AT&T Stadium, Arlington",4,2-0,2,0,0.08932963,8.93%
+11,F,2026-06-14,Netherlands,Japan,"AT&T Stadium, Arlington",5,0-1,0,1,0.08702721,8.70%
+11,F,2026-06-14,Netherlands,Japan,"AT&T Stadium, Arlington",6,2-1,2,1,0.08464136,8.46%
+11,F,2026-06-14,Netherlands,Japan,"AT&T Stadium, Arlington",7,1-2,1,2,0.06165266,6.17%
+11,F,2026-06-14,Netherlands,Japan,"AT&T Stadium, Arlington",8,0-2,0,2,0.04739515,4.74%
+11,F,2026-06-14,Netherlands,Japan,"AT&T Stadium, Arlington",9,2-2,2,2,0.04009957,4.01%
+11,F,2026-06-14,Netherlands,Japan,"AT&T Stadium, Arlington",10,3-0,3,0,0.03873398,3.87%
+12,F,2026-06-14,Sweden,Tunisia,"Estadio BBVA, Guadalupe",1,1-1,1,1,0.14447879,14.45%
+12,F,2026-06-14,Sweden,Tunisia,"Estadio BBVA, Guadalupe",2,1-0,1,0,0.12639424,12.64%
+12,F,2026-06-14,Sweden,Tunisia,"Estadio BBVA, Guadalupe",3,0-0,0,0,0.1241671,12.42%
+12,F,2026-06-14,Sweden,Tunisia,"Estadio BBVA, Guadalupe",4,0-1,0,1,0.0913854,9.14%
+12,F,2026-06-14,Sweden,Tunisia,"Estadio BBVA, Guadalupe",5,2-0,2,0,0.08766903,8.77%
+12,F,2026-06-14,Sweden,Tunisia,"Estadio BBVA, Guadalupe",6,2-1,2,1,0.08252663,8.25%
+12,F,2026-06-14,Sweden,Tunisia,"Estadio BBVA, Guadalupe",7,1-2,1,2,0.06182005,6.18%
+12,F,2026-06-14,Sweden,Tunisia,"Estadio BBVA, Guadalupe",8,0-2,0,2,0.04919451,4.92%
+12,F,2026-06-14,Sweden,Tunisia,"Estadio BBVA, Guadalupe",9,2-2,2,2,0.03884294,3.88%
+12,F,2026-06-14,Sweden,Tunisia,"Estadio BBVA, Guadalupe",10,3-0,3,0,0.03672296,3.67%
+13,H,2026-06-15,Saudi Arabia,Uruguay,"Hard Rock Stadium, Miami Gardens",1,0-1,0,1,0.1402246,14.02%
+13,H,2026-06-15,Saudi Arabia,Uruguay,"Hard Rock Stadium, Miami Gardens",2,0-2,0,2,0.13715126,13.72%
+13,H,2026-06-15,Saudi Arabia,Uruguay,"Hard Rock Stadium, Miami Gardens",3,1-1,1,1,0.11116829,11.12%
+13,H,2026-06-15,Saudi Arabia,Uruguay,"Hard Rock Stadium, Miami Gardens",4,0-0,0,0,0.09249464,9.25%
+13,H,2026-06-15,Saudi Arabia,Uruguay,"Hard Rock Stadium, Miami Gardens",5,1-2,1,2,0.09220193,9.22%
+13,H,2026-06-15,Saudi Arabia,Uruguay,"Hard Rock Stadium, Miami Gardens",6,0-3,0,3,0.08341811,8.34%
+13,H,2026-06-15,Saudi Arabia,Uruguay,"Hard Rock Stadium, Miami Gardens",7,1-3,1,3,0.05607904,5.61%
+13,H,2026-06-15,Saudi Arabia,Uruguay,"Hard Rock Stadium, Miami Gardens",8,1-0,1,0,0.04528061,4.53%
+13,H,2026-06-15,Saudi Arabia,Uruguay,"Hard Rock Stadium, Miami Gardens",9,0-4,0,4,0.03805241,3.81%
+13,H,2026-06-15,Saudi Arabia,Uruguay,"Hard Rock Stadium, Miami Gardens",10,2-1,2,1,0.03397023,3.40%
+14,H,2026-06-15,Spain,Cape Verde,"Mercedes-Benz Stadium, Atlanta",1,3-0,3,0,0.15380707,15.38%
+14,H,2026-06-15,Spain,Cape Verde,"Mercedes-Benz Stadium, Atlanta",2,2-0,2,0,0.14658983,14.66%
+14,H,2026-06-15,Spain,Cape Verde,"Mercedes-Benz Stadium, Atlanta",3,4-0,4,0,0.12103473,12.10%
+14,H,2026-06-15,Spain,Cape Verde,"Mercedes-Benz Stadium, Atlanta",4,1-0,1,0,0.08952554,8.95%
+14,H,2026-06-15,Spain,Cape Verde,"Mercedes-Benz Stadium, Atlanta",5,5-0,5,0,0.07619627,7.62%
+14,H,2026-06-15,Spain,Cape Verde,"Mercedes-Benz Stadium, Atlanta",6,3-1,3,1,0.05970084,5.97%
+14,H,2026-06-15,Spain,Cape Verde,"Mercedes-Benz Stadium, Atlanta",7,2-1,2,1,0.05689944,5.69%
+14,H,2026-06-15,Spain,Cape Verde,"Mercedes-Benz Stadium, Atlanta",8,4-1,4,1,0.04698012,4.70%
+14,H,2026-06-15,Spain,Cape Verde,"Mercedes-Benz Stadium, Atlanta",9,6-0,6,0,0.03997387,4.00%
+14,H,2026-06-15,Spain,Cape Verde,"Mercedes-Benz Stadium, Atlanta",10,1-1,1,1,0.03976829,3.98%
+15,G,2026-06-15,Iran,New Zealand,"SoFi Stadium, Inglewood",1,1-0,1,0,0.14075233,14.08%
+15,G,2026-06-15,Iran,New Zealand,"SoFi Stadium, Inglewood",2,2-0,2,0,0.13238881,13.24%
+15,G,2026-06-15,Iran,New Zealand,"SoFi Stadium, Inglewood",3,1-1,1,1,0.11627379,11.63%
+15,G,2026-06-15,Iran,New Zealand,"SoFi Stadium, Inglewood",4,0-0,0,0,0.09705254,9.71%
+15,G,2026-06-15,Iran,New Zealand,"SoFi Stadium, Inglewood",5,2-1,2,1,0.09247757,9.25%
+15,G,2026-06-15,Iran,New Zealand,"SoFi Stadium, Inglewood",6,3-0,3,0,0.077216,7.72%
+15,G,2026-06-15,Iran,New Zealand,"SoFi Stadium, Inglewood",7,3-1,3,1,0.0539377,5.39%
+15,G,2026-06-15,Iran,New Zealand,"SoFi Stadium, Inglewood",8,0-1,0,1,0.04984008,4.98%
+15,G,2026-06-15,Iran,New Zealand,"SoFi Stadium, Inglewood",9,1-2,1,2,0.03691852,3.69%
+15,G,2026-06-15,Iran,New Zealand,"SoFi Stadium, Inglewood",10,4-0,4,0,0.03377727,3.38%
+16,G,2026-06-15,Belgium,Egypt,"Lumen Field, Seattle",1,1-0,1,0,0.1339903,13.40%
+16,G,2026-06-15,Belgium,Egypt,"Lumen Field, Seattle",2,1-1,1,1,0.12254115,12.25%
+16,G,2026-06-15,Belgium,Egypt,"Lumen Field, Seattle",3,2-0,2,0,0.12221197,12.22%
+16,G,2026-06-15,Belgium,Egypt,"Lumen Field, Seattle",4,0-0,0,0,0.09731347,9.73%
+16,G,2026-06-15,Belgium,Egypt,"Lumen Field, Seattle",5,2-1,2,1,0.09380902,9.38%
+16,G,2026-06-15,Belgium,Egypt,"Lumen Field, Seattle",6,3-0,3,0,0.06860849,6.86%
+16,G,2026-06-15,Belgium,Egypt,"Lumen Field, Seattle",7,0-1,0,1,0.05500594,5.50%
+16,G,2026-06-15,Belgium,Egypt,"Lumen Field, Seattle",8,3-1,3,1,0.05266338,5.27%
+16,G,2026-06-15,Belgium,Egypt,"Lumen Field, Seattle",9,1-2,1,2,0.04275531,4.28%
+16,G,2026-06-15,Belgium,Egypt,"Lumen Field, Seattle",10,2-2,2,2,0.03600356,3.60%
+17,I,2026-06-16,France,Senegal,"MetLife Stadium, East Rutherford",1,1-0,1,0,0.13599858,13.60%
+17,I,2026-06-16,France,Senegal,"MetLife Stadium, East Rutherford",2,1-1,1,1,0.13171523,13.17%
+17,I,2026-06-16,France,Senegal,"MetLife Stadium, East Rutherford",3,2-0,2,0,0.11254903,11.25%
+17,I,2026-06-16,France,Senegal,"MetLife Stadium, East Rutherford",4,0-0,0,0,0.10924691,10.92%
+17,I,2026-06-16,France,Senegal,"MetLife Stadium, East Rutherford",5,2-1,2,1,0.0910759,9.11%
+17,I,2026-06-16,France,Senegal,"MetLife Stadium, East Rutherford",6,0-1,0,1,0.06674009,6.67%
+17,I,2026-06-16,France,Senegal,"MetLife Stadium, East Rutherford",7,3-0,3,0,0.05707037,5.71%
+17,I,2026-06-16,France,Senegal,"MetLife Stadium, East Rutherford",8,1-2,1,2,0.04844791,4.84%
+17,I,2026-06-16,France,Senegal,"MetLife Stadium, East Rutherford",9,3-1,3,1,0.04618196,4.62%
+17,I,2026-06-16,France,Senegal,"MetLife Stadium, East Rutherford",10,2-2,2,2,0.03684981,3.68%
+18,I,2026-06-16,Iraq,Norway,"Gillette Stadium, Foxborough",1,0-1,0,1,0.1480165,14.80%
+18,I,2026-06-16,Iraq,Norway,"Gillette Stadium, Foxborough",2,0-2,0,2,0.14519837,14.52%
+18,I,2026-06-16,Iraq,Norway,"Gillette Stadium, Foxborough",3,1-1,1,1,0.10702161,10.70%
+18,I,2026-06-16,Iraq,Norway,"Gillette Stadium, Foxborough",4,0-0,0,0,0.09541794,9.54%
+18,I,2026-06-16,Iraq,Norway,"Gillette Stadium, Foxborough",5,1-2,1,2,0.08955356,8.96%
+18,I,2026-06-16,Iraq,Norway,"Gillette Stadium, Foxborough",6,0-3,0,3,0.08909936,8.91%
+18,I,2026-06-16,Iraq,Norway,"Gillette Stadium, Foxborough",7,1-3,1,3,0.05495355,5.50%
+18,I,2026-06-16,Iraq,Norway,"Gillette Stadium, Foxborough",8,1-0,1,0,0.04312073,4.31%
+18,I,2026-06-16,Iraq,Norway,"Gillette Stadium, Foxborough",9,0-4,0,4,0.04100612,4.10%
+18,I,2026-06-16,Iraq,Norway,"Gillette Stadium, Foxborough",10,2-1,2,1,0.03000336,3.00%
+19,J,2026-06-16,Argentina,Algeria,"Arrowhead Stadium, Kansas City",1,2-0,2,0,0.14686094,14.69%
+19,J,2026-06-16,Argentina,Algeria,"Arrowhead Stadium, Kansas City",2,1-0,1,0,0.13823908,13.82%
+19,J,2026-06-16,Argentina,Algeria,"Arrowhead Stadium, Kansas City",3,1-1,1,1,0.09921349,9.92%
+19,J,2026-06-16,Argentina,Algeria,"Arrowhead Stadium, Kansas City",4,3-0,3,0,0.09764297,9.76%
+19,J,2026-06-16,Argentina,Algeria,"Arrowhead Stadium, Kansas City",5,2-1,2,1,0.08995059,9.00%
+19,J,2026-06-16,Argentina,Algeria,"Arrowhead Stadium, Kansas City",6,0-0,0,0,0.08284797,8.28%
+19,J,2026-06-16,Argentina,Algeria,"Arrowhead Stadium, Kansas City",7,3-1,3,1,0.05980517,5.98%
+19,J,2026-06-16,Argentina,Algeria,"Arrowhead Stadium, Kansas City",8,4-0,4,0,0.04868968,4.87%
+19,J,2026-06-16,Argentina,Algeria,"Arrowhead Stadium, Kansas City",9,0-1,0,1,0.03619971,3.62%
+19,J,2026-06-16,Argentina,Algeria,"Arrowhead Stadium, Kansas City",10,4-1,4,1,0.02982186,2.98%
+20,J,2026-06-16,Austria,Jordan,"Levi's Stadium, Santa Clara",1,1-0,1,0,0.13628354,13.63%
+20,J,2026-06-16,Austria,Jordan,"Levi's Stadium, Santa Clara",2,1-1,1,1,0.13178117,13.18%
+20,J,2026-06-16,Austria,Jordan,"Levi's Stadium, Santa Clara",3,2-0,2,0,0.11260077,11.26%
+20,J,2026-06-16,Austria,Jordan,"Levi's Stadium, Santa Clara",4,0-0,0,0,0.10959093,10.96%
+20,J,2026-06-16,Austria,Jordan,"Levi's Stadium, Santa Clara",5,2-1,2,1,0.09098449,9.10%
+20,J,2026-06-16,Austria,Jordan,"Levi's Stadium, Santa Clara",6,0-1,0,1,0.0668921,6.69%
+20,J,2026-06-16,Austria,Jordan,"Levi's Stadium, Santa Clara",7,3-0,3,0,0.05701075,5.70%
+20,J,2026-06-16,Austria,Jordan,"Levi's Stadium, Santa Clara",8,1-2,1,2,0.04840126,4.84%
+20,J,2026-06-16,Austria,Jordan,"Levi's Stadium, Santa Clara",9,3-1,3,1,0.04606624,4.61%
+20,J,2026-06-16,Austria,Jordan,"Levi's Stadium, Santa Clara",10,2-2,2,2,0.03675897,3.68%
+21,L,2026-06-17,Ghana,Panama,"BMO Field, Toronto",1,0-1,0,1,0.13341187,13.34%
+21,L,2026-06-17,Ghana,Panama,"BMO Field, Toronto",2,1-1,1,1,0.13151388,13.15%
+21,L,2026-06-17,Ghana,Panama,"BMO Field, Toronto",3,0-2,0,2,0.11152092,11.15%
+21,L,2026-06-17,Ghana,Panama,"BMO Field, Toronto",4,0-0,0,0,0.1066993,10.67%
+21,L,2026-06-17,Ghana,Panama,"BMO Field, Toronto",5,1-2,1,2,0.09172071,9.17%
+21,L,2026-06-17,Ghana,Panama,"BMO Field, Toronto",6,1-0,1,0,0.06596626,6.60%
+21,L,2026-06-17,Ghana,Panama,"BMO Field, Toronto",7,0-3,0,3,0.05703659,5.70%
+21,L,2026-06-17,Ghana,Panama,"BMO Field, Toronto",8,2-1,2,1,0.04916545,4.92%
+21,L,2026-06-17,Ghana,Panama,"BMO Field, Toronto",9,1-3,1,3,0.04690991,4.69%
+21,L,2026-06-17,Ghana,Panama,"BMO Field, Toronto",10,2-2,2,2,0.03771798,3.77%
+22,L,2026-06-17,England,Croatia,"AT&T Stadium, Arlington",1,1-1,1,1,0.13985262,13.99%
+22,L,2026-06-17,England,Croatia,"AT&T Stadium, Arlington",2,1-0,1,0,0.12809503,12.81%
+22,L,2026-06-17,England,Croatia,"AT&T Stadium, Arlington",3,0-0,0,0,0.11485184,11.49%
+22,L,2026-06-17,England,Croatia,"AT&T Stadium, Arlington",4,2-0,2,0,0.09706062,9.71%
+22,L,2026-06-17,England,Croatia,"AT&T Stadium, Arlington",5,2-1,2,1,0.08763767,8.76%
+22,L,2026-06-17,England,Croatia,"AT&T Stadium, Arlington",6,0-1,0,1,0.07950823,7.95%
+22,L,2026-06-17,England,Croatia,"AT&T Stadium, Arlington",7,1-2,1,2,0.05739786,5.74%
+22,L,2026-06-17,England,Croatia,"AT&T Stadium, Arlington",8,3-0,3,0,0.04460307,4.46%
+22,L,2026-06-17,England,Croatia,"AT&T Stadium, Arlington",9,0-2,0,2,0.04163445,4.16%
+22,L,2026-06-17,England,Croatia,"AT&T Stadium, Arlington",10,3-1,3,1,0.04027286,4.03%
+23,K,2026-06-17,Portugal,DR Congo,"NRG Stadium, Houston",1,2-0,2,0,0.14943783,14.94%
+23,K,2026-06-17,Portugal,DR Congo,"NRG Stadium, Houston",2,1-0,1,0,0.13471871,13.47%
+23,K,2026-06-17,Portugal,DR Congo,"NRG Stadium, Houston",3,3-0,3,0,0.10394998,10.39%
+23,K,2026-06-17,Portugal,DR Congo,"NRG Stadium, Houston",4,1-1,1,1,0.0935206,9.35%
+23,K,2026-06-17,Portugal,DR Congo,"NRG Stadium, Houston",5,2-1,2,1,0.08870941,8.87%
+23,K,2026-06-17,Portugal,DR Congo,"NRG Stadium, Houston",6,0-0,0,0,0.07713288,7.71%
+23,K,2026-06-17,Portugal,DR Congo,"NRG Stadium, Houston",7,3-1,3,1,0.06170687,6.17%
+23,K,2026-06-17,Portugal,DR Congo,"NRG Stadium, Houston",8,4-0,4,0,0.05423124,5.42%
+23,K,2026-06-17,Portugal,DR Congo,"NRG Stadium, Houston",9,0-1,0,1,0.03223892,3.22%
+23,K,2026-06-17,Portugal,DR Congo,"NRG Stadium, Houston",10,4-1,4,1,0.03219279,3.22%
+24,K,2026-06-17,Uzbekistan,Colombia,"Estadio Azteca, Mexico City",1,0-1,0,1,0.13963142,13.96%
+24,K,2026-06-17,Uzbekistan,Colombia,"Estadio Azteca, Mexico City",2,1-1,1,1,0.12412865,12.41%
+24,K,2026-06-17,Uzbekistan,Colombia,"Estadio Azteca, Mexico City",3,0-2,0,2,0.123422,12.34%
+24,K,2026-06-17,Uzbekistan,Colombia,"Estadio Azteca, Mexico City",4,0-0,0,0,0.10355157,10.36%
+24,K,2026-06-17,Uzbekistan,Colombia,"Estadio Azteca, Mexico City",5,1-2,1,2,0.09228627,9.23%
+24,K,2026-06-17,Uzbekistan,Colombia,"Estadio Azteca, Mexico City",6,0-3,0,3,0.06729132,6.73%
+24,K,2026-06-17,Uzbekistan,Colombia,"Estadio Azteca, Mexico City",7,1-0,1,0,0.05770645,5.77%
+24,K,2026-06-17,Uzbekistan,Colombia,"Estadio Azteca, Mexico City",8,1-3,1,3,0.05031571,5.03%
+24,K,2026-06-17,Uzbekistan,Colombia,"Estadio Azteca, Mexico City",9,2-1,2,1,0.04218848,4.22%
+24,K,2026-06-17,Uzbekistan,Colombia,"Estadio Azteca, Mexico City",10,2-2,2,2,0.03450258,3.45%
+25,A,2026-06-18,Czechia,South Africa,"Mercedes-Benz Stadium, Atlanta",1,1-0,1,0,0.13974908,13.97%
+25,A,2026-06-18,Czechia,South Africa,"Mercedes-Benz Stadium, Atlanta",2,1-1,1,1,0.12902273,12.90%
+25,A,2026-06-18,Czechia,South Africa,"Mercedes-Benz Stadium, Atlanta",3,2-0,2,0,0.11770652,11.77%
+25,A,2026-06-18,Czechia,South Africa,"Mercedes-Benz Stadium, Atlanta",4,0-0,0,0,0.10919936,10.92%
+25,A,2026-06-18,Czechia,South Africa,"Mercedes-Benz Stadium, Atlanta",5,2-1,2,1,0.09114299,9.11%
+25,A,2026-06-18,Czechia,South Africa,"Mercedes-Benz Stadium, Atlanta",6,0-1,0,1,0.06374405,6.37%
+25,A,2026-06-18,Czechia,South Africa,"Mercedes-Benz Stadium, Atlanta",7,3-0,3,0,0.06097601,6.10%
+25,A,2026-06-18,Czechia,South Africa,"Mercedes-Benz Stadium, Atlanta",8,3-1,3,1,0.04721519,4.72%
+25,A,2026-06-18,Czechia,South Africa,"Mercedes-Benz Stadium, Atlanta",9,1-2,1,2,0.04541155,4.54%
+25,A,2026-06-18,Czechia,South Africa,"Mercedes-Benz Stadium, Atlanta",10,2-2,2,2,0.03528711,3.53%
+26,B,2026-06-18,Switzerland,Bosnia and Herzegovina,"SoFi Stadium, Inglewood",1,2-0,2,0,0.14906714,14.91%
+26,B,2026-06-18,Switzerland,Bosnia and Herzegovina,"SoFi Stadium, Inglewood",2,1-0,1,0,0.13563477,13.56%
+26,B,2026-06-18,Switzerland,Bosnia and Herzegovina,"SoFi Stadium, Inglewood",3,3-0,3,0,0.10270205,10.27%
+26,B,2026-06-18,Switzerland,Bosnia and Herzegovina,"SoFi Stadium, Inglewood",4,1-1,1,1,0.09468587,9.47%
+26,B,2026-06-18,Switzerland,Bosnia and Herzegovina,"SoFi Stadium, Inglewood",5,2-1,2,1,0.08895716,8.90%
+26,B,2026-06-18,Switzerland,Bosnia and Herzegovina,"SoFi Stadium, Inglewood",6,0-0,0,0,0.07839489,7.84%
+26,B,2026-06-18,Switzerland,Bosnia and Herzegovina,"SoFi Stadium, Inglewood",7,3-1,3,1,0.06128838,6.13%
+26,B,2026-06-18,Switzerland,Bosnia and Herzegovina,"SoFi Stadium, Inglewood",8,4-0,4,0,0.05306859,5.31%
+26,B,2026-06-18,Switzerland,Bosnia and Herzegovina,"SoFi Stadium, Inglewood",9,0-1,0,1,0.03303826,3.30%
+26,B,2026-06-18,Switzerland,Bosnia and Herzegovina,"SoFi Stadium, Inglewood",10,4-1,4,1,0.03166916,3.17%
+27,B,2026-06-18,Canada,Qatar,"BC Place, Vancouver",1,2-0,2,0,0.14695375,14.70%
+27,B,2026-06-18,Canada,Qatar,"BC Place, Vancouver",2,1-0,1,0,0.13338186,13.34%
+27,B,2026-06-18,Canada,Qatar,"BC Place, Vancouver",3,3-0,3,0,0.10134294,10.13%
+27,B,2026-06-18,Canada,Qatar,"BC Place, Vancouver",4,1-1,1,1,0.09547661,9.55%
+27,B,2026-06-18,Canada,Qatar,"BC Place, Vancouver",5,2-1,2,1,0.08978596,8.98%
+27,B,2026-06-18,Canada,Qatar,"BC Place, Vancouver",6,0-0,0,0,0.07734581,7.73%
+27,B,2026-06-18,Canada,Qatar,"BC Place, Vancouver",7,3-1,3,1,0.06191862,6.19%
+27,B,2026-06-18,Canada,Qatar,"BC Place, Vancouver",8,4-0,4,0,0.05241645,5.24%
+27,B,2026-06-18,Canada,Qatar,"BC Place, Vancouver",9,0-1,0,1,0.033274,3.33%
+27,B,2026-06-18,Canada,Qatar,"BC Place, Vancouver",10,4-1,4,1,0.03202546,3.20%
+28,A,2026-06-18,Mexico,South Korea,"Estadio Akron, Zapopan",1,1-1,1,1,0.13857745,13.86%
+28,A,2026-06-18,Mexico,South Korea,"Estadio Akron, Zapopan",2,1-0,1,0,0.13029088,13.03%
+28,A,2026-06-18,Mexico,South Korea,"Estadio Akron, Zapopan",3,0-0,0,0,0.11450592,11.45%
+28,A,2026-06-18,Mexico,South Korea,"Estadio Akron, Zapopan",4,2-0,2,0,0.10017479,10.02%
+28,A,2026-06-18,Mexico,South Korea,"Estadio Akron, Zapopan",5,2-1,2,1,0.0883202,8.83%
+28,A,2026-06-18,Mexico,South Korea,"Estadio Akron, Zapopan",6,0-1,0,1,0.07725033,7.73%
+28,A,2026-06-18,Mexico,South Korea,"Estadio Akron, Zapopan",7,1-2,1,2,0.05553561,5.55%
+28,A,2026-06-18,Mexico,South Korea,"Estadio Akron, Zapopan",8,3-0,3,0,0.04681956,4.68%
+28,A,2026-06-18,Mexico,South Korea,"Estadio Akron, Zapopan",9,3-1,3,1,0.04127898,4.13%
+28,A,2026-06-18,Mexico,South Korea,"Estadio Akron, Zapopan",10,0-2,0,2,0.03960786,3.96%
+29,C,2026-06-19,Brazil,Haiti,"Gillette Stadium, Foxborough",1,2-0,2,0,0.15923747,15.92%
+29,C,2026-06-19,Brazil,Haiti,"Gillette Stadium, Foxborough",2,3-0,3,0,0.13536453,13.54%
+29,C,2026-06-19,Brazil,Haiti,"Gillette Stadium, Foxborough",3,1-0,1,0,0.11899698,11.90%
+29,C,2026-06-19,Brazil,Haiti,"Gillette Stadium, Foxborough",4,4-0,4,0,0.08630297,8.63%
+29,C,2026-06-19,Brazil,Haiti,"Gillette Stadium, Foxborough",5,2-1,2,1,0.07502111,7.50%
+29,C,2026-06-19,Brazil,Haiti,"Gillette Stadium, Foxborough",6,1-1,1,1,0.06471803,6.47%
+29,C,2026-06-19,Brazil,Haiti,"Gillette Stadium, Foxborough",7,3-1,3,1,0.06377392,6.38%
+29,C,2026-06-19,Brazil,Haiti,"Gillette Stadium, Foxborough",8,0-0,0,0,0.05485159,5.49%
+29,C,2026-06-19,Brazil,Haiti,"Gillette Stadium, Foxborough",9,5-0,5,0,0.04401864,4.40%
+29,C,2026-06-19,Brazil,Haiti,"Gillette Stadium, Foxborough",10,4-1,4,1,0.04065968,4.07%
+30,C,2026-06-19,Scotland,Morocco,"Lincoln Financial Field, Philadelphia",1,1-1,1,1,0.14726586,14.73%
+30,C,2026-06-19,Scotland,Morocco,"Lincoln Financial Field, Philadelphia",2,0-0,0,0,0.12305007,12.31%
+30,C,2026-06-19,Scotland,Morocco,"Lincoln Financial Field, Philadelphia",3,0-1,0,1,0.11057746,11.06%
+30,C,2026-06-19,Scotland,Morocco,"Lincoln Financial Field, Philadelphia",4,1-0,1,0,0.10504352,10.50%
+30,C,2026-06-19,Scotland,Morocco,"Lincoln Financial Field, Philadelphia",5,1-2,1,2,0.07566973,7.57%
+30,C,2026-06-19,Scotland,Morocco,"Lincoln Financial Field, Philadelphia",6,2-1,2,1,0.07229176,7.23%
+30,C,2026-06-19,Scotland,Morocco,"Lincoln Financial Field, Philadelphia",7,0-2,0,2,0.07006689,7.01%
+30,C,2026-06-19,Scotland,Morocco,"Lincoln Financial Field, Philadelphia",8,2-0,2,0,0.0639508,6.40%
+30,C,2026-06-19,Scotland,Morocco,"Lincoln Financial Field, Philadelphia",9,2-2,2,2,0.04086031,4.09%
+30,C,2026-06-19,Scotland,Morocco,"Lincoln Financial Field, Philadelphia",10,1-3,1,3,0.02851306,2.85%
+31,D,2026-06-19,Turkiye,Paraguay,"Levi's Stadium, Santa Clara",1,1-1,1,1,0.14473279,14.47%
+31,D,2026-06-19,Turkiye,Paraguay,"Levi's Stadium, Santa Clara",2,1-0,1,0,0.12160522,12.16%
+31,D,2026-06-19,Turkiye,Paraguay,"Levi's Stadium, Santa Clara",3,0-0,0,0,0.12050169,12.05%
+31,D,2026-06-19,Turkiye,Paraguay,"Levi's Stadium, Santa Clara",4,0-1,0,1,0.09164768,9.16%
+31,D,2026-06-19,Turkiye,Paraguay,"Levi's Stadium, Santa Clara",5,2-0,2,0,0.08459238,8.46%
+31,D,2026-06-19,Turkiye,Paraguay,"Levi's Stadium, Santa Clara",6,2-1,2,1,0.08259156,8.26%
+31,D,2026-06-19,Turkiye,Paraguay,"Levi's Stadium, Santa Clara",7,1-2,1,2,0.06423159,6.42%
+31,D,2026-06-19,Turkiye,Paraguay,"Levi's Stadium, Santa Clara",8,0-2,0,2,0.05116315,5.12%
+31,D,2026-06-19,Turkiye,Paraguay,"Levi's Stadium, Santa Clara",9,2-2,2,2,0.04031903,4.03%
+31,D,2026-06-19,Turkiye,Paraguay,"Levi's Stadium, Santa Clara",10,3-0,3,0,0.03539985,3.54%
+32,D,2026-06-19,United States,Australia,"Lumen Field, Seattle",1,1-1,1,1,0.14767223,14.77%
+32,D,2026-06-19,United States,Australia,"Lumen Field, Seattle",2,0-0,0,0,0.12585917,12.59%
+32,D,2026-06-19,United States,Australia,"Lumen Field, Seattle",3,1-0,1,0,0.10982452,10.98%
+32,D,2026-06-19,United States,Australia,"Lumen Field, Seattle",4,0-1,0,1,0.10904282,10.90%
+32,D,2026-06-19,United States,Australia,"Lumen Field, Seattle",5,2-1,2,1,0.07358024,7.36%
+32,D,2026-06-19,United States,Australia,"Lumen Field, Seattle",6,1-2,1,2,0.07311356,7.31%
+32,D,2026-06-19,United States,Australia,"Lumen Field, Seattle",7,2-0,2,0,0.06755219,6.76%
+32,D,2026-06-19,United States,Australia,"Lumen Field, Seattle",8,0-2,0,2,0.06669801,6.67%
+32,D,2026-06-19,United States,Australia,"Lumen Field, Seattle",9,2-2,2,2,0.04007311,4.01%
+32,D,2026-06-19,United States,Australia,"Lumen Field, Seattle",10,3-1,3,1,0.02688593,2.69%
+33,E,2026-06-20,Germany,Ivory Coast,"BMO Field, Toronto",1,1-0,1,0,0.1409391,14.09%
+33,E,2026-06-20,Germany,Ivory Coast,"BMO Field, Toronto",2,2-0,2,0,0.13347297,13.35%
+33,E,2026-06-20,Germany,Ivory Coast,"BMO Field, Toronto",3,1-1,1,1,0.11529932,11.53%
+33,E,2026-06-20,Germany,Ivory Coast,"BMO Field, Toronto",4,0-0,0,0,0.09637284,9.64%
+33,E,2026-06-20,Germany,Ivory Coast,"BMO Field, Toronto",5,2-1,2,1,0.09239356,9.24%
+33,E,2026-06-20,Germany,Ivory Coast,"BMO Field, Toronto",6,3-0,3,0,0.07843496,7.84%
+33,E,2026-06-20,Germany,Ivory Coast,"BMO Field, Toronto",7,3-1,3,1,0.05429478,5.43%
+33,E,2026-06-20,Germany,Ivory Coast,"BMO Field, Toronto",8,0-1,0,1,0.04897434,4.90%
+33,E,2026-06-20,Germany,Ivory Coast,"BMO Field, Toronto",9,1-2,1,2,0.03627876,3.63%
+33,E,2026-06-20,Germany,Ivory Coast,"BMO Field, Toronto",10,4-0,4,0,0.03456904,3.46%
+34,E,2026-06-20,Ecuador,Curacao,"Arrowhead Stadium, Kansas City",1,2-0,2,0,0.16126845,16.13%
+34,E,2026-06-20,Ecuador,Curacao,"Arrowhead Stadium, Kansas City",2,3-0,3,0,0.13668461,13.67%
+34,E,2026-06-20,Ecuador,Curacao,"Arrowhead Stadium, Kansas City",3,1-0,1,0,0.12101427,12.10%
+34,E,2026-06-20,Ecuador,Curacao,"Arrowhead Stadium, Kansas City",4,4-0,4,0,0.08688626,8.69%
+34,E,2026-06-20,Ecuador,Curacao,"Arrowhead Stadium, Kansas City",5,2-1,2,1,0.0741825,7.42%
+34,E,2026-06-20,Ecuador,Curacao,"Arrowhead Stadium, Kansas City",6,1-1,1,1,0.06418487,6.42%
+34,E,2026-06-20,Ecuador,Curacao,"Arrowhead Stadium, Kansas City",7,3-1,3,1,0.06287409,6.29%
+34,E,2026-06-20,Ecuador,Curacao,"Arrowhead Stadium, Kansas City",8,0-0,0,0,0.05572303,5.57%
+34,E,2026-06-20,Ecuador,Curacao,"Arrowhead Stadium, Kansas City",9,5-0,5,0,0.04418477,4.42%
+34,E,2026-06-20,Ecuador,Curacao,"Arrowhead Stadium, Kansas City",10,4-1,4,1,0.03996715,4.00%
+35,F,2026-06-20,Netherlands,Sweden,"NRG Stadium, Houston",1,1-0,1,0,0.13523746,13.52%
+35,F,2026-06-20,Netherlands,Sweden,"NRG Stadium, Houston",2,2-0,2,0,0.13475945,13.48%
+35,F,2026-06-20,Netherlands,Sweden,"NRG Stadium, Houston",3,1-1,1,1,0.11069229,11.07%
+35,F,2026-06-20,Netherlands,Sweden,"NRG Stadium, Houston",4,2-1,2,1,0.09332911,9.33%
+35,F,2026-06-20,Netherlands,Sweden,"NRG Stadium, Houston",5,0-0,0,0,0.08839586,8.84%
+35,F,2026-06-20,Netherlands,Sweden,"NRG Stadium, Houston",6,3-0,3,0,0.08332214,8.33%
+35,F,2026-06-20,Netherlands,Sweden,"NRG Stadium, Houston",7,3-1,3,1,0.05770565,5.77%
+35,F,2026-06-20,Netherlands,Sweden,"NRG Stadium, Houston",8,0-1,0,1,0.04418738,4.42%
+35,F,2026-06-20,Netherlands,Sweden,"NRG Stadium, Houston",9,4-0,4,0,0.03863873,3.86%
+35,F,2026-06-20,Netherlands,Sweden,"NRG Stadium, Houston",10,1-2,1,2,0.03484597,3.48%
+36,F,2026-06-20,Tunisia,Japan,"Estadio BBVA, Guadalupe",1,0-1,0,1,0.13966574,13.97%
+36,F,2026-06-20,Tunisia,Japan,"Estadio BBVA, Guadalupe",2,1-1,1,1,0.12706112,12.71%
+36,F,2026-06-20,Tunisia,Japan,"Estadio BBVA, Guadalupe",3,0-2,0,2,0.12004451,12.00%
+36,F,2026-06-20,Tunisia,Japan,"Estadio BBVA, Guadalupe",4,0-0,0,0,0.10679278,10.68%
+36,F,2026-06-20,Tunisia,Japan,"Estadio BBVA, Guadalupe",5,1-2,1,2,0.09169853,9.17%
+36,F,2026-06-20,Tunisia,Japan,"Estadio BBVA, Guadalupe",6,0-3,0,3,0.06353214,6.35%
+36,F,2026-06-20,Tunisia,Japan,"Estadio BBVA, Guadalupe",7,1-0,1,0,0.06120143,6.12%
+36,F,2026-06-20,Tunisia,Japan,"Estadio BBVA, Guadalupe",8,1-3,1,3,0.04853036,4.85%
+36,F,2026-06-20,Tunisia,Japan,"Estadio BBVA, Guadalupe",9,2-1,2,1,0.04411742,4.41%
+36,F,2026-06-20,Tunisia,Japan,"Estadio BBVA, Guadalupe",10,2-2,2,2,0.03502293,3.50%
+37,H,2026-06-21,Uruguay,Cape Verde,"Hard Rock Stadium, Miami Gardens",1,2-0,2,0,0.15209038,15.21%
+37,H,2026-06-21,Uruguay,Cape Verde,"Hard Rock Stadium, Miami Gardens",2,1-0,1,0,0.13950101,13.95%
+37,H,2026-06-21,Uruguay,Cape Verde,"Hard Rock Stadium, Miami Gardens",3,3-0,3,0,0.10416563,10.42%
+37,H,2026-06-21,Uruguay,Cape Verde,"Hard Rock Stadium, Miami Gardens",4,1-1,1,1,0.09396163,9.40%
+37,H,2026-06-21,Uruguay,Cape Verde,"Hard Rock Stadium, Miami Gardens",5,2-1,2,1,0.08775499,8.78%
+37,H,2026-06-21,Uruguay,Cape Verde,"Hard Rock Stadium, Miami Gardens",6,0-0,0,0,0.0805936,8.06%
+37,H,2026-06-21,Uruguay,Cape Verde,"Hard Rock Stadium, Miami Gardens",7,3-1,3,1,0.06010277,6.01%
+37,H,2026-06-21,Uruguay,Cape Verde,"Hard Rock Stadium, Miami Gardens",8,4-0,4,0,0.05350673,5.35%
+37,H,2026-06-21,Uruguay,Cape Verde,"Hard Rock Stadium, Miami Gardens",9,0-1,0,1,0.03303128,3.30%
+37,H,2026-06-21,Uruguay,Cape Verde,"Hard Rock Stadium, Miami Gardens",10,4-1,4,1,0.03087297,3.09%
+38,H,2026-06-21,Spain,Saudi Arabia,"Mercedes-Benz Stadium, Atlanta",1,3-0,3,0,0.15172111,15.17%
+38,H,2026-06-21,Spain,Saudi Arabia,"Mercedes-Benz Stadium, Atlanta",2,2-0,2,0,0.14598649,14.60%
+38,H,2026-06-21,Spain,Saudi Arabia,"Mercedes-Benz Stadium, Atlanta",3,4-0,4,0,0.11826074,11.83%
+38,H,2026-06-21,Spain,Saudi Arabia,"Mercedes-Benz Stadium, Atlanta",4,1-0,1,0,0.08987841,8.99%
+38,H,2026-06-21,Spain,Saudi Arabia,"Mercedes-Benz Stadium, Atlanta",5,5-0,5,0,0.07374374,7.37%
+38,H,2026-06-21,Spain,Saudi Arabia,"Mercedes-Benz Stadium, Atlanta",6,3-1,3,1,0.06103706,6.10%
+38,H,2026-06-21,Spain,Saudi Arabia,"Mercedes-Benz Stadium, Atlanta",7,2-1,2,1,0.05873004,5.87%
+38,H,2026-06-21,Spain,Saudi Arabia,"Mercedes-Benz Stadium, Atlanta",8,4-1,4,1,0.04757603,4.76%
+38,H,2026-06-21,Spain,Saudi Arabia,"Mercedes-Benz Stadium, Atlanta",9,1-1,1,1,0.04144082,4.14%
+38,H,2026-06-21,Spain,Saudi Arabia,"Mercedes-Benz Stadium, Atlanta",10,6-0,6,0,0.03832027,3.83%
+39,G,2026-06-21,Belgium,Iran,"SoFi Stadium, Inglewood",1,1-1,1,1,0.13567518,13.57%
+39,G,2026-06-21,Belgium,Iran,"SoFi Stadium, Inglewood",2,1-0,1,0,0.12957561,12.96%
+39,G,2026-06-21,Belgium,Iran,"SoFi Stadium, Inglewood",3,0-0,0,0,0.10911408,10.91%
+39,G,2026-06-21,Belgium,Iran,"SoFi Stadium, Inglewood",4,2-0,2,0,0.10404202,10.40%
+39,G,2026-06-21,Belgium,Iran,"SoFi Stadium, Inglewood",5,2-1,2,1,0.0904283,9.04%
+39,G,2026-06-21,Belgium,Iran,"SoFi Stadium, Inglewood",6,0-1,0,1,0.07178237,7.18%
+39,G,2026-06-21,Belgium,Iran,"SoFi Stadium, Inglewood",7,1-2,1,2,0.05360105,5.36%
+39,G,2026-06-21,Belgium,Iran,"SoFi Stadium, Inglewood",8,3-0,3,0,0.05085272,5.09%
+39,G,2026-06-21,Belgium,Iran,"SoFi Stadium, Inglewood",9,3-1,3,1,0.04419872,4.42%
+39,G,2026-06-21,Belgium,Iran,"SoFi Stadium, Inglewood",10,2-2,2,2,0.03929796,3.93%
+40,G,2026-06-21,New Zealand,Egypt,"BC Place, Vancouver",1,1-1,1,1,0.13967684,13.97%
+40,G,2026-06-21,New Zealand,Egypt,"BC Place, Vancouver",2,0-1,0,1,0.12844147,12.84%
+40,G,2026-06-21,New Zealand,Egypt,"BC Place, Vancouver",3,0-0,0,0,0.11483257,11.48%
+40,G,2026-06-21,New Zealand,Egypt,"BC Place, Vancouver",4,0-2,0,2,0.09751986,9.75%
+40,G,2026-06-21,New Zealand,Egypt,"BC Place, Vancouver",5,1-2,1,2,0.08773576,8.77%
+40,G,2026-06-21,New Zealand,Egypt,"BC Place, Vancouver",6,1-0,1,0,0.07918968,7.92%
+40,G,2026-06-21,New Zealand,Egypt,"BC Place, Vancouver",7,2-1,2,1,0.05711962,5.71%
+40,G,2026-06-21,New Zealand,Egypt,"BC Place, Vancouver",8,0-3,0,3,0.04492072,4.49%
+40,G,2026-06-21,New Zealand,Egypt,"BC Place, Vancouver",9,2-0,2,0,0.04133428,4.13%
+40,G,2026-06-21,New Zealand,Egypt,"BC Place, Vancouver",10,1-3,1,3,0.04041386,4.04%
+41,I,2026-06-22,Norway,Senegal,"MetLife Stadium, East Rutherford",1,1-1,1,1,0.14262261,14.26%
+41,I,2026-06-22,Norway,Senegal,"MetLife Stadium, East Rutherford",2,1-0,1,0,0.11784954,11.78%
+41,I,2026-06-22,Norway,Senegal,"MetLife Stadium, East Rutherford",3,0-0,0,0,0.11190238,11.19%
+41,I,2026-06-22,Norway,Senegal,"MetLife Stadium, East Rutherford",4,2-0,2,0,0.08648271,8.65%
+41,I,2026-06-22,Norway,Senegal,"MetLife Stadium, East Rutherford",5,2-1,2,1,0.08571694,8.57%
+41,I,2026-06-22,Norway,Senegal,"MetLife Stadium, East Rutherford",6,0-1,0,1,0.08509495,8.51%
+41,I,2026-06-22,Norway,Senegal,"MetLife Stadium, East Rutherford",7,1-2,1,2,0.06425443,6.43%
+41,I,2026-06-22,Norway,Senegal,"MetLife Stadium, East Rutherford",8,0-2,0,2,0.04859618,4.86%
+41,I,2026-06-22,Norway,Senegal,"MetLife Stadium, East Rutherford",9,2-2,2,2,0.04247897,4.25%
+41,I,2026-06-22,Norway,Senegal,"MetLife Stadium, East Rutherford",10,3-0,3,0,0.03811614,3.81%
+42,I,2026-06-22,France,Iraq,"Lincoln Financial Field, Philadelphia",1,2-0,2,0,0.15780498,15.78%
+42,I,2026-06-22,France,Iraq,"Lincoln Financial Field, Philadelphia",2,3-0,3,0,0.13318518,13.32%
+42,I,2026-06-22,France,Iraq,"Lincoln Financial Field, Philadelphia",3,1-0,1,0,0.11861921,11.86%
+42,I,2026-06-22,France,Iraq,"Lincoln Financial Field, Philadelphia",4,4-0,4,0,0.08430482,8.43%
+42,I,2026-06-22,France,Iraq,"Lincoln Financial Field, Philadelphia",5,2-1,2,1,0.07635555,7.64%
+42,I,2026-06-22,France,Iraq,"Lincoln Financial Field, Philadelphia",6,1-1,1,1,0.06634479,6.63%
+42,I,2026-06-22,France,Iraq,"Lincoln Financial Field, Philadelphia",7,3-1,3,1,0.06444301,6.44%
+42,I,2026-06-22,France,Iraq,"Lincoln Financial Field, Philadelphia",8,0-0,0,0,0.05526224,5.53%
+42,I,2026-06-22,France,Iraq,"Lincoln Financial Field, Philadelphia",9,5-0,5,0,0.04269125,4.27%
+42,I,2026-06-22,France,Iraq,"Lincoln Financial Field, Philadelphia",10,4-1,4,1,0.04079174,4.08%
+43,J,2026-06-22,Argentina,Austria,"AT&T Stadium, Arlington",1,1-0,1,0,0.14071786,14.07%
+43,J,2026-06-22,Argentina,Austria,"AT&T Stadium, Arlington",2,2-0,2,0,0.1358167,13.58%
+43,J,2026-06-22,Argentina,Austria,"AT&T Stadium, Arlington",3,1-1,1,1,0.11282034,11.28%
+43,J,2026-06-22,Argentina,Austria,"AT&T Stadium, Arlington",4,0-0,0,0,0.09416811,9.42%
+43,J,2026-06-22,Argentina,Austria,"AT&T Stadium, Arlington",5,2-1,2,1,0.0922667,9.23%
+43,J,2026-06-22,Argentina,Austria,"AT&T Stadium, Arlington",6,3-0,3,0,0.08145396,8.15%
+43,J,2026-06-22,Argentina,Austria,"AT&T Stadium, Arlington",7,3-1,3,1,0.05533552,5.53%
+43,J,2026-06-22,Argentina,Austria,"AT&T Stadium, Arlington",8,0-1,0,1,0.0467488,4.67%
+43,J,2026-06-22,Argentina,Austria,"AT&T Stadium, Arlington",9,4-0,4,0,0.03663806,3.66%
+43,J,2026-06-22,Argentina,Austria,"AT&T Stadium, Arlington",10,1-2,1,2,0.03483827,3.48%
+44,J,2026-06-22,Jordan,Algeria,"Levi's Stadium, Santa Clara",1,1-1,1,1,0.14576426,14.58%
+44,J,2026-06-22,Jordan,Algeria,"Levi's Stadium, Santa Clara",2,0-0,0,0,0.1216743,12.17%
+44,J,2026-06-22,Jordan,Algeria,"Levi's Stadium, Santa Clara",3,0-1,0,1,0.11901013,11.90%
+44,J,2026-06-22,Jordan,Algeria,"Levi's Stadium, Santa Clara",4,1-0,1,0,0.0953779,9.54%
+44,J,2026-06-22,Jordan,Algeria,"Levi's Stadium, Santa Clara",5,1-2,1,2,0.08082397,8.08%
+44,J,2026-06-22,Jordan,Algeria,"Levi's Stadium, Santa Clara",6,0-2,0,2,0.08067055,8.07%
+44,J,2026-06-22,Jordan,Algeria,"Levi's Stadium, Santa Clara",7,2-1,2,1,0.06638249,6.64%
+44,J,2026-06-22,Jordan,Algeria,"Levi's Stadium, Santa Clara",8,2-0,2,0,0.0544179,5.44%
+44,J,2026-06-22,Jordan,Algeria,"Levi's Stadium, Santa Clara",9,2-2,2,2,0.04048884,4.05%
+44,J,2026-06-22,Jordan,Algeria,"Levi's Stadium, Santa Clara",10,1-3,1,3,0.03286478,3.29%
+45,L,2026-06-23,England,Ghana,"Gillette Stadium, Foxborough",1,2-0,2,0,0.15791181,15.79%
+45,L,2026-06-23,England,Ghana,"Gillette Stadium, Foxborough",2,3-0,3,0,0.1410548,14.11%
+45,L,2026-06-23,England,Ghana,"Gillette Stadium, Foxborough",3,1-0,1,0,0.11254462,11.25%
+45,L,2026-06-23,England,Ghana,"Gillette Stadium, Foxborough",4,4-0,4,0,0.09449795,9.45%
+45,L,2026-06-23,England,Ghana,"Gillette Stadium, Foxborough",5,2-1,2,1,0.07116004,7.12%
+45,L,2026-06-23,England,Ghana,"Gillette Stadium, Foxborough",6,3-1,3,1,0.06356374,6.36%
+45,L,2026-06-23,England,Ghana,"Gillette Stadium, Foxborough",7,1-1,1,1,0.05842038,5.84%
+45,L,2026-06-23,England,Ghana,"Gillette Stadium, Foxborough",8,5-0,5,0,0.0506462,5.06%
+45,L,2026-06-23,England,Ghana,"Gillette Stadium, Foxborough",9,0-0,0,0,0.04929098,4.93%
+45,L,2026-06-23,England,Ghana,"Gillette Stadium, Foxborough",10,4-1,4,1,0.04258376,4.26%
+46,L,2026-06-23,Panama,Croatia,"BMO Field, Toronto",1,1-1,1,1,0.13684176,13.68%
+46,L,2026-06-23,Panama,Croatia,"BMO Field, Toronto",2,0-1,0,1,0.13458335,13.46%
+46,L,2026-06-23,Panama,Croatia,"BMO Field, Toronto",3,0-0,0,0,0.11553594,11.55%
+46,L,2026-06-23,Panama,Croatia,"BMO Field, Toronto",4,0-2,0,2,0.10483413,10.48%
+46,L,2026-06-23,Panama,Croatia,"BMO Field, Toronto",5,1-2,1,2,0.08870372,8.87%
+46,L,2026-06-23,Panama,Croatia,"BMO Field, Toronto",6,1-0,1,0,0.07479269,7.48%
+46,L,2026-06-23,Panama,Croatia,"BMO Field, Toronto",7,2-1,2,1,0.05263021,5.26%
+46,L,2026-06-23,Panama,Croatia,"BMO Field, Toronto",8,0-3,0,3,0.04983418,4.98%
+46,L,2026-06-23,Panama,Croatia,"BMO Field, Toronto",9,1-3,1,3,0.0421664,4.22%
+46,L,2026-06-23,Panama,Croatia,"BMO Field, Toronto",10,2-2,2,2,0.03752762,3.75%
+47,K,2026-06-23,Portugal,Uzbekistan,"NRG Stadium, Houston",1,1-0,1,0,0.14122971,14.12%
+47,K,2026-06-23,Portugal,Uzbekistan,"NRG Stadium, Houston",2,2-0,2,0,0.13442877,13.44%
+47,K,2026-06-23,Portugal,Uzbekistan,"NRG Stadium, Houston",3,1-1,1,1,0.11449856,11.45%
+47,K,2026-06-23,Portugal,Uzbekistan,"NRG Stadium, Houston",4,0-0,0,0,0.09593487,9.59%
+47,K,2026-06-23,Portugal,Uzbekistan,"NRG Stadium, Houston",5,2-1,2,1,0.09227617,9.23%
+47,K,2026-06-23,Portugal,Uzbekistan,"NRG Stadium, Houston",6,3-0,3,0,0.07944805,7.94%
+47,K,2026-06-23,Portugal,Uzbekistan,"NRG Stadium, Houston",7,3-1,3,1,0.05453566,5.45%
+47,K,2026-06-23,Portugal,Uzbekistan,"NRG Stadium, Houston",8,0-1,0,1,0.04829874,4.83%
+47,K,2026-06-23,Portugal,Uzbekistan,"NRG Stadium, Houston",9,1-2,1,2,0.0357252,3.57%
+47,K,2026-06-23,Portugal,Uzbekistan,"NRG Stadium, Houston",10,4-0,4,0,0.03521563,3.52%
+48,K,2026-06-23,Colombia,DR Congo,"Estadio Akron, Zapopan",1,2-0,2,0,0.15133959,15.13%
+48,K,2026-06-23,Colombia,DR Congo,"Estadio Akron, Zapopan",2,1-0,1,0,0.13240863,13.24%
+48,K,2026-06-23,Colombia,DR Congo,"Estadio Akron, Zapopan",3,3-0,3,0,0.10865874,10.87%
+48,K,2026-06-23,Colombia,DR Congo,"Estadio Akron, Zapopan",4,1-1,1,1,0.08926427,8.93%
+48,K,2026-06-23,Colombia,DR Congo,"Estadio Akron, Zapopan",5,2-1,2,1,0.08739535,8.74%
+48,K,2026-06-23,Colombia,DR Congo,"Estadio Akron, Zapopan",6,0-0,0,0,0.07335521,7.34%
+48,K,2026-06-23,Colombia,DR Congo,"Estadio Akron, Zapopan",7,3-1,3,1,0.06274808,6.27%
+48,K,2026-06-23,Colombia,DR Congo,"Estadio Akron, Zapopan",8,4-0,4,0,0.05851107,5.85%
+48,K,2026-06-23,Colombia,DR Congo,"Estadio Akron, Zapopan",9,4-1,4,1,0.03378888,3.38%
+48,K,2026-06-23,Colombia,DR Congo,"Estadio Akron, Zapopan",10,0-1,0,1,0.02955992,2.96%
+49,C,2026-06-24,Scotland,Brazil,"Hard Rock Stadium, Miami Gardens",1,0-1,0,1,0.13646326,13.65%
+49,C,2026-06-24,Scotland,Brazil,"Hard Rock Stadium, Miami Gardens",2,1-1,1,1,0.13385071,13.39%
+49,C,2026-06-24,Scotland,Brazil,"Hard Rock Stadium, Miami Gardens",3,0-0,0,0,0.11263709,11.26%
+49,C,2026-06-24,Scotland,Brazil,"Hard Rock Stadium, Miami Gardens",4,0-2,0,2,0.10994117,10.99%
+49,C,2026-06-24,Scotland,Brazil,"Hard Rock Stadium, Miami Gardens",5,1-2,1,2,0.09000724,9.00%
+49,C,2026-06-24,Scotland,Brazil,"Hard Rock Stadium, Miami Gardens",6,1-0,1,0,0.07008414,7.01%
+49,C,2026-06-24,Scotland,Brazil,"Hard Rock Stadium, Miami Gardens",7,0-3,0,3,0.05421489,5.42%
+49,C,2026-06-24,Scotland,Brazil,"Hard Rock Stadium, Miami Gardens",8,2-1,2,1,0.04980983,4.98%
+49,C,2026-06-24,Scotland,Brazil,"Hard Rock Stadium, Miami Gardens",9,1-3,1,3,0.04438494,4.44%
+49,C,2026-06-24,Scotland,Brazil,"Hard Rock Stadium, Miami Gardens",10,2-2,2,2,0.03684381,3.68%
+50,C,2026-06-24,Morocco,Haiti,"Mercedes-Benz Stadium, Atlanta",1,2-0,2,0,0.1461,14.61%
+50,C,2026-06-24,Morocco,Haiti,"Mercedes-Benz Stadium, Atlanta",2,1-0,1,0,0.1406351,14.06%
+50,C,2026-06-24,Morocco,Haiti,"Mercedes-Benz Stadium, Atlanta",3,1-1,1,1,0.10170765,10.17%
+50,C,2026-06-24,Morocco,Haiti,"Mercedes-Benz Stadium, Atlanta",4,3-0,3,0,0.09494277,9.49%
+50,C,2026-06-24,Morocco,Haiti,"Mercedes-Benz Stadium, Atlanta",5,2-1,2,1,0.09012886,9.01%
+50,C,2026-06-24,Morocco,Haiti,"Mercedes-Benz Stadium, Atlanta",6,0-0,0,0,0.08612633,8.61%
+50,C,2026-06-24,Morocco,Haiti,"Mercedes-Benz Stadium, Atlanta",7,3-1,3,1,0.05857004,5.86%
+50,C,2026-06-24,Morocco,Haiti,"Mercedes-Benz Stadium, Atlanta",8,4-0,4,0,0.04627376,4.63%
+50,C,2026-06-24,Morocco,Haiti,"Mercedes-Benz Stadium, Atlanta",9,0-1,0,1,0.03818111,3.82%
+50,C,2026-06-24,Morocco,Haiti,"Mercedes-Benz Stadium, Atlanta",10,4-1,4,1,0.02854621,2.85%
+51,B,2026-06-24,Switzerland,Canada,"BC Place, Vancouver",1,1-1,1,1,0.13732231,13.73%
+51,B,2026-06-24,Switzerland,Canada,"BC Place, Vancouver",2,1-0,1,0,0.12836762,12.84%
+51,B,2026-06-24,Switzerland,Canada,"BC Place, Vancouver",3,0-0,0,0,0.11063102,11.06%
+51,B,2026-06-24,Switzerland,Canada,"BC Place, Vancouver",4,2-0,2,0,0.10106829,10.11%
+51,B,2026-06-24,Switzerland,Canada,"BC Place, Vancouver",5,2-1,2,1,0.08957812,8.96%
+51,B,2026-06-24,Switzerland,Canada,"BC Place, Vancouver",6,0-1,0,1,0.07450526,7.45%
+51,B,2026-06-24,Switzerland,Canada,"BC Place, Vancouver",7,1-2,1,2,0.05532296,5.53%
+51,B,2026-06-24,Switzerland,Canada,"BC Place, Vancouver",8,3-0,3,0,0.04834786,4.83%
+51,B,2026-06-24,Switzerland,Canada,"BC Place, Vancouver",9,3-1,3,1,0.04285132,4.29%
+51,B,2026-06-24,Switzerland,Canada,"BC Place, Vancouver",10,2-2,2,2,0.03969712,3.97%
+52,B,2026-06-24,Bosnia and Herzegovina,Qatar,"Lumen Field, Seattle",1,1-1,1,1,0.13759813,13.76%
+52,B,2026-06-24,Bosnia and Herzegovina,Qatar,"Lumen Field, Seattle",2,1-0,1,0,0.1253409,12.53%
+52,B,2026-06-24,Bosnia and Herzegovina,Qatar,"Lumen Field, Seattle",3,0-0,0,0,0.10847101,10.85%
+52,B,2026-06-24,Bosnia and Herzegovina,Qatar,"Lumen Field, Seattle",4,2-0,2,0,0.09901083,9.90%
+52,B,2026-06-24,Bosnia and Herzegovina,Qatar,"Lumen Field, Seattle",5,2-1,2,1,0.08984551,8.98%
+52,B,2026-06-24,Bosnia and Herzegovina,Qatar,"Lumen Field, Seattle",6,0-1,0,1,0.07457006,7.46%
+52,B,2026-06-24,Bosnia and Herzegovina,Qatar,"Lumen Field, Seattle",7,1-2,1,2,0.05675492,5.68%
+52,B,2026-06-24,Bosnia and Herzegovina,Qatar,"Lumen Field, Seattle",8,3-0,3,0,0.04740978,4.74%
+52,B,2026-06-24,Bosnia and Herzegovina,Qatar,"Lumen Field, Seattle",9,3-1,3,1,0.04302111,4.30%
+52,B,2026-06-24,Bosnia and Herzegovina,Qatar,"Lumen Field, Seattle",10,2-2,2,2,0.0407643,4.08%
+53,A,2026-06-24,Czechia,Mexico,"Estadio Azteca, Mexico City",1,1-1,1,1,0.14081205,14.08%
+53,A,2026-06-24,Czechia,Mexico,"Estadio Azteca, Mexico City",2,0-1,0,1,0.12798032,12.80%
+53,A,2026-06-24,Czechia,Mexico,"Estadio Azteca, Mexico City",3,0-0,0,0,0.11665487,11.67%
+53,A,2026-06-24,Czechia,Mexico,"Estadio Azteca, Mexico City",4,0-2,0,2,0.09541978,9.54%
+53,A,2026-06-24,Czechia,Mexico,"Estadio Azteca, Mexico City",5,1-2,1,2,0.08676413,8.68%
+53,A,2026-06-24,Czechia,Mexico,"Estadio Azteca, Mexico City",6,1-0,1,0,0.08163197,8.16%
+53,A,2026-06-24,Czechia,Mexico,"Estadio Azteca, Mexico City",7,2-1,2,1,0.05819946,5.82%
+53,A,2026-06-24,Czechia,Mexico,"Estadio Azteca, Mexico City",8,0-3,0,3,0.04311617,4.31%
+53,A,2026-06-24,Czechia,Mexico,"Estadio Azteca, Mexico City",9,2-0,2,0,0.04293346,4.29%
+53,A,2026-06-24,Czechia,Mexico,"Estadio Azteca, Mexico City",10,2-2,2,2,0.03944682,3.94%
+54,A,2026-06-24,South Africa,South Korea,"Estadio BBVA, Guadalupe",1,0-1,0,1,0.13337075,13.34%
+54,A,2026-06-24,South Africa,South Korea,"Estadio BBVA, Guadalupe",2,1-1,1,1,0.13105682,13.11%
+54,A,2026-06-24,South Africa,South Korea,"Estadio BBVA, Guadalupe",3,0-2,0,2,0.11207347,11.21%
+54,A,2026-06-24,South Africa,South Korea,"Estadio BBVA, Guadalupe",4,0-0,0,0,0.10608343,10.61%
+54,A,2026-06-24,South Africa,South Korea,"Estadio BBVA, Guadalupe",5,1-2,1,2,0.09190708,9.19%
+54,A,2026-06-24,South Africa,South Korea,"Estadio BBVA, Guadalupe",6,1-0,1,0,0.06531021,6.53%
+54,A,2026-06-24,South Africa,South Korea,"Estadio BBVA, Guadalupe",7,0-3,0,3,0.05763596,5.76%
+54,A,2026-06-24,South Africa,South Korea,"Estadio BBVA, Guadalupe",8,2-1,2,1,0.04885208,4.89%
+54,A,2026-06-24,South Africa,South Korea,"Estadio BBVA, Guadalupe",9,1-3,1,3,0.04726501,4.73%
+54,A,2026-06-24,South Africa,South Korea,"Estadio BBVA, Guadalupe",10,2-2,2,2,0.0376847,3.77%
+55,E,2026-06-25,Curacao,Ivory Coast,"Lincoln Financial Field, Philadelphia",1,0-1,0,1,0.1368993,13.69%
+55,E,2026-06-25,Curacao,Ivory Coast,"Lincoln Financial Field, Philadelphia",2,1-1,1,1,0.12939973,12.94%
+55,E,2026-06-25,Curacao,Ivory Coast,"Lincoln Financial Field, Philadelphia",3,0-2,0,2,0.11589217,11.59%
+55,E,2026-06-25,Curacao,Ivory Coast,"Lincoln Financial Field, Philadelphia",4,0-0,0,0,0.10711372,10.71%
+55,E,2026-06-25,Curacao,Ivory Coast,"Lincoln Financial Field, Philadelphia",5,1-2,1,2,0.09170481,9.17%
+55,E,2026-06-25,Curacao,Ivory Coast,"Lincoln Financial Field, Philadelphia",6,1-0,1,0,0.06368639,6.37%
+55,E,2026-06-25,Curacao,Ivory Coast,"Lincoln Financial Field, Philadelphia",7,0-3,0,3,0.06023019,6.02%
+55,E,2026-06-25,Curacao,Ivory Coast,"Lincoln Financial Field, Philadelphia",8,1-3,1,3,0.04765981,4.77%
+55,E,2026-06-25,Curacao,Ivory Coast,"Lincoln Financial Field, Philadelphia",9,2-1,2,1,0.0465424,4.65%
+55,E,2026-06-25,Curacao,Ivory Coast,"Lincoln Financial Field, Philadelphia",10,2-2,2,2,0.03628275,3.63%
+56,E,2026-06-25,Ecuador,Germany,"MetLife Stadium, East Rutherford",1,1-1,1,1,0.14722003,14.72%
+56,E,2026-06-25,Ecuador,Germany,"MetLife Stadium, East Rutherford",2,0-0,0,0,0.12541412,12.54%
+56,E,2026-06-25,Ecuador,Germany,"MetLife Stadium, East Rutherford",3,1-0,1,0,0.11568576,11.57%
+56,E,2026-06-25,Ecuador,Germany,"MetLife Stadium, East Rutherford",4,0-1,0,1,0.10278453,10.28%
+56,E,2026-06-25,Ecuador,Germany,"MetLife Stadium, East Rutherford",5,2-1,2,1,0.07709591,7.71%
+56,E,2026-06-25,Ecuador,Germany,"MetLife Stadium, East Rutherford",6,2-0,2,0,0.0743499,7.43%
+56,E,2026-06-25,Ecuador,Germany,"MetLife Stadium, East Rutherford",7,1-2,1,2,0.06938973,6.94%
+56,E,2026-06-25,Ecuador,Germany,"MetLife Stadium, East Rutherford",8,0-2,0,2,0.06022934,6.02%
+56,E,2026-06-25,Ecuador,Germany,"MetLife Stadium, East Rutherford",9,2-2,2,2,0.03997167,4.00%
+56,E,2026-06-25,Ecuador,Germany,"MetLife Stadium, East Rutherford",10,3-1,3,1,0.02960719,2.96%
+57,F,2026-06-25,Japan,Sweden,"AT&T Stadium, Arlington",1,1-0,1,0,0.13517457,13.52%
+57,F,2026-06-25,Japan,Sweden,"AT&T Stadium, Arlington",2,1-1,1,1,0.12305108,12.31%
+57,F,2026-06-25,Japan,Sweden,"AT&T Stadium, Arlington",3,2-0,2,0,0.12231082,12.23%
+57,F,2026-06-25,Japan,Sweden,"AT&T Stadium, Arlington",4,0-0,0,0,0.09875661,9.88%
+57,F,2026-06-25,Japan,Sweden,"AT&T Stadium, Arlington",5,2-1,2,1,0.09348289,9.35%
+57,F,2026-06-25,Japan,Sweden,"AT&T Stadium, Arlington",6,3-0,3,0,0.0681417,6.81%
+57,F,2026-06-25,Japan,Sweden,"AT&T Stadium, Arlington",7,0-1,0,1,0.05574393,5.57%
+57,F,2026-06-25,Japan,Sweden,"AT&T Stadium, Arlington",8,3-1,3,1,0.05208111,5.21%
+57,F,2026-06-25,Japan,Sweden,"AT&T Stadium, Arlington",9,1-2,1,2,0.0427494,4.27%
+57,F,2026-06-25,Japan,Sweden,"AT&T Stadium, Arlington",10,2-2,2,2,0.03572477,3.57%
+58,F,2026-06-25,Tunisia,Netherlands,"Arrowhead Stadium, Kansas City",1,0-1,0,1,0.14239501,14.24%
+58,F,2026-06-25,Tunisia,Netherlands,"Arrowhead Stadium, Kansas City",2,0-2,0,2,0.1338676,13.39%
+58,F,2026-06-25,Tunisia,Netherlands,"Arrowhead Stadium, Kansas City",3,1-1,1,1,0.11565315,11.57%
+58,F,2026-06-25,Tunisia,Netherlands,"Arrowhead Stadium, Kansas City",4,0-0,0,0,0.09784328,9.78%
+58,F,2026-06-25,Tunisia,Netherlands,"Arrowhead Stadium, Kansas City",5,1-2,1,2,0.09204652,9.20%
+58,F,2026-06-25,Tunisia,Netherlands,"Arrowhead Stadium, Kansas City",6,0-3,0,3,0.07813162,7.81%
+58,F,2026-06-25,Tunisia,Netherlands,"Arrowhead Stadium, Kansas City",7,1-3,1,3,0.05372281,5.37%
+58,F,2026-06-25,Tunisia,Netherlands,"Arrowhead Stadium, Kansas City",8,1-0,1,0,0.0495332,4.95%
+58,F,2026-06-25,Tunisia,Netherlands,"Arrowhead Stadium, Kansas City",9,2-1,2,1,0.03614654,3.61%
+58,F,2026-06-25,Tunisia,Netherlands,"Arrowhead Stadium, Kansas City",10,0-4,0,4,0.03420105,3.42%
+59,D,2026-06-25,Turkiye,United States,"SoFi Stadium, Inglewood",1,1-1,1,1,0.13630945,13.63%
+59,D,2026-06-25,Turkiye,United States,"SoFi Stadium, Inglewood",2,1-0,1,0,0.13138453,13.14%
+59,D,2026-06-25,Turkiye,United States,"SoFi Stadium, Inglewood",3,0-0,0,0,0.11169836,11.17%
+59,D,2026-06-25,Turkiye,United States,"SoFi Stadium, Inglewood",4,2-0,2,0,0.10407982,10.41%
+59,D,2026-06-25,Turkiye,United States,"SoFi Stadium, Inglewood",5,2-1,2,1,0.08970415,8.97%
+59,D,2026-06-25,Turkiye,United States,"SoFi Stadium, Inglewood",6,0-1,0,1,0.07319843,7.32%
+59,D,2026-06-25,Turkiye,United States,"SoFi Stadium, Inglewood",7,1-2,1,2,0.05340098,5.34%
+59,D,2026-06-25,Turkiye,United States,"SoFi Stadium, Inglewood",8,3-0,3,0,0.050229,5.02%
+59,D,2026-06-25,Turkiye,United States,"SoFi Stadium, Inglewood",9,3-1,3,1,0.04329129,4.33%
+59,D,2026-06-25,Turkiye,United States,"SoFi Stadium, Inglewood",10,2-2,2,2,0.03865703,3.87%
+60,D,2026-06-25,Paraguay,Australia,"Levi's Stadium, Santa Clara",1,1-1,1,1,0.14439711,14.44%
+60,D,2026-06-25,Paraguay,Australia,"Levi's Stadium, Santa Clara",2,1-0,1,0,0.1233908,12.34%
+60,D,2026-06-25,Paraguay,Australia,"Levi's Stadium, Santa Clara",3,0-0,0,0,0.12109806,12.11%
+60,D,2026-06-25,Paraguay,Australia,"Levi's Stadium, Santa Clara",4,0-1,0,1,0.09069366,9.07%
+60,D,2026-06-25,Paraguay,Australia,"Levi's Stadium, Santa Clara",5,2-0,2,0,0.08630607,8.63%
+60,D,2026-06-25,Paraguay,Australia,"Levi's Stadium, Santa Clara",6,2-1,2,1,0.08298848,8.30%
+60,D,2026-06-25,Paraguay,Australia,"Levi's Stadium, Santa Clara",7,1-2,1,2,0.06311205,6.31%
+60,D,2026-06-25,Paraguay,Australia,"Levi's Stadium, Santa Clara",8,0-2,0,2,0.04991491,4.99%
+60,D,2026-06-25,Paraguay,Australia,"Levi's Stadium, Santa Clara",9,2-2,2,2,0.03989921,3.99%
+60,D,2026-06-25,Paraguay,Australia,"Levi's Stadium, Santa Clara",10,3-0,3,0,0.03637492,3.64%
+61,I,2026-06-26,Norway,France,"Gillette Stadium, Foxborough",1,1-1,1,1,0.14398811,14.40%
+61,I,2026-06-26,Norway,France,"Gillette Stadium, Foxborough",2,0-1,0,1,0.11555057,11.56%
+61,I,2026-06-26,Norway,France,"Gillette Stadium, Foxborough",3,0-0,0,0,0.11354994,11.35%
+61,I,2026-06-26,Norway,France,"Gillette Stadium, Foxborough",4,1-0,1,0,0.08913355,8.91%
+61,I,2026-06-26,Norway,France,"Gillette Stadium, Foxborough",5,1-2,1,2,0.08380842,8.38%
+61,I,2026-06-26,Norway,France,"Gillette Stadium, Foxborough",6,0-2,0,2,0.0823628,8.24%
+61,I,2026-06-26,Norway,France,"Gillette Stadium, Foxborough",7,2-1,2,1,0.06659789,6.66%
+61,I,2026-06-26,Norway,France,"Gillette Stadium, Foxborough",8,2-0,2,0,0.05200879,5.20%
+61,I,2026-06-26,Norway,France,"Gillette Stadium, Foxborough",9,2-2,2,2,0.04263971,4.26%
+61,I,2026-06-26,Norway,France,"Gillette Stadium, Foxborough",10,1-3,1,3,0.03577257,3.58%
+62,I,2026-06-26,Senegal,Iraq,"BMO Field, Toronto",1,2-0,2,0,0.14493295,14.49%
+62,I,2026-06-26,Senegal,Iraq,"BMO Field, Toronto",2,1-0,1,0,0.13838976,13.84%
+62,I,2026-06-26,Senegal,Iraq,"BMO Field, Toronto",3,1-1,1,1,0.10153325,10.15%
+62,I,2026-06-26,Senegal,Iraq,"BMO Field, Toronto",4,3-0,3,0,0.09486317,9.49%
+62,I,2026-06-26,Senegal,Iraq,"BMO Field, Toronto",5,2-1,2,1,0.09062278,9.06%
+62,I,2026-06-26,Senegal,Iraq,"BMO Field, Toronto",6,0-0,0,0,0.08440878,8.44%
+62,I,2026-06-26,Senegal,Iraq,"BMO Field, Toronto",7,3-1,3,1,0.05931546,5.93%
+62,I,2026-06-26,Senegal,Iraq,"BMO Field, Toronto",8,4-0,4,0,0.04656819,4.66%
+62,I,2026-06-26,Senegal,Iraq,"BMO Field, Toronto",9,0-1,0,1,0.03777685,3.78%
+62,I,2026-06-26,Senegal,Iraq,"BMO Field, Toronto",10,4-1,4,1,0.02911787,2.91%
+63,G,2026-06-26,Egypt,Iran,"Lumen Field, Seattle",1,1-1,1,1,0.14662093,14.66%
+63,G,2026-06-26,Egypt,Iran,"Lumen Field, Seattle",2,0-0,0,0,0.12382436,12.38%
+63,G,2026-06-26,Egypt,Iran,"Lumen Field, Seattle",3,0-1,0,1,0.11748399,11.75%
+63,G,2026-06-26,Egypt,Iran,"Lumen Field, Seattle",4,1-0,1,0,0.09925962,9.93%
+63,G,2026-06-26,Egypt,Iran,"Lumen Field, Seattle",5,1-2,1,2,0.0789008,7.89%
+63,G,2026-06-26,Egypt,Iran,"Lumen Field, Seattle",6,0-2,0,2,0.07743363,7.74%
+63,G,2026-06-26,Egypt,Iran,"Lumen Field, Seattle",7,2-1,2,1,0.06790865,6.79%
+63,G,2026-06-26,Egypt,Iran,"Lumen Field, Seattle",8,2-0,2,0,0.05736104,5.74%
+63,G,2026-06-26,Egypt,Iran,"Lumen Field, Seattle",9,2-2,2,2,0.04019789,4.02%
+63,G,2026-06-26,Egypt,Iran,"Lumen Field, Seattle",10,1-3,1,3,0.03113639,3.11%
+64,G,2026-06-26,New Zealand,Belgium,"BC Place, Vancouver",1,0-2,0,2,0.14445533,14.45%
+64,G,2026-06-26,New Zealand,Belgium,"BC Place, Vancouver",2,0-1,0,1,0.14417088,14.42%
+64,G,2026-06-26,New Zealand,Belgium,"BC Place, Vancouver",3,1-1,1,1,0.10569629,10.57%
+64,G,2026-06-26,New Zealand,Belgium,"BC Place, Vancouver",4,0-0,0,0,0.09146166,9.15%
+64,G,2026-06-26,New Zealand,Belgium,"BC Place, Vancouver",5,0-3,0,3,0.09046426,9.05%
+64,G,2026-06-26,New Zealand,Belgium,"BC Place, Vancouver",6,1-2,1,2,0.09026134,9.03%
+64,G,2026-06-26,New Zealand,Belgium,"BC Place, Vancouver",7,1-3,1,3,0.05652561,5.65%
+64,G,2026-06-26,New Zealand,Belgium,"BC Place, Vancouver",8,0-4,0,4,0.04248952,4.25%
+64,G,2026-06-26,New Zealand,Belgium,"BC Place, Vancouver",9,1-0,1,0,0.04153614,4.15%
+64,G,2026-06-26,New Zealand,Belgium,"BC Place, Vancouver",10,2-1,2,1,0.03001963,3.00%
+65,H,2026-06-26,Cape Verde,Saudi Arabia,"NRG Stadium, Houston",1,1-1,1,1,0.14670323,14.67%
+65,H,2026-06-26,Cape Verde,Saudi Arabia,"NRG Stadium, Houston",2,0-0,0,0,0.11955938,11.96%
+65,H,2026-06-26,Cape Verde,Saudi Arabia,"NRG Stadium, Houston",3,1-0,1,0,0.10972777,10.97%
+65,H,2026-06-26,Cape Verde,Saudi Arabia,"NRG Stadium, Houston",4,0-1,0,1,0.10177833,10.18%
+65,H,2026-06-26,Cape Verde,Saudi Arabia,"NRG Stadium, Houston",5,2-1,2,1,0.07725598,7.73%
+65,H,2026-06-26,Cape Verde,Saudi Arabia,"NRG Stadium, Houston",6,1-2,1,2,0.07226557,7.23%
+65,H,2026-06-26,Cape Verde,Saudi Arabia,"NRG Stadium, Houston",7,2-0,2,0,0.0712882,7.13%
+65,H,2026-06-26,Cape Verde,Saudi Arabia,"NRG Stadium, Houston",8,0-2,0,2,0.06237583,6.24%
+65,H,2026-06-26,Cape Verde,Saudi Arabia,"NRG Stadium, Houston",9,2-2,2,2,0.04186167,4.19%
+65,H,2026-06-26,Cape Verde,Saudi Arabia,"NRG Stadium, Houston",10,3-1,3,1,0.029835,2.98%
+66,H,2026-06-26,Uruguay,Spain,"Estadio Akron, Zapopan",1,0-1,0,1,0.14445538,14.45%
+66,H,2026-06-26,Uruguay,Spain,"Estadio Akron, Zapopan",2,1-1,1,1,0.12786769,12.79%
+66,H,2026-06-26,Uruguay,Spain,"Estadio Akron, Zapopan",3,0-2,0,2,0.12120091,12.12%
+66,H,2026-06-26,Uruguay,Spain,"Estadio Akron, Zapopan",4,0-0,0,0,0.11212224,11.21%
+66,H,2026-06-26,Uruguay,Spain,"Estadio Akron, Zapopan",5,1-2,1,2,0.0902667,9.03%
+66,H,2026-06-26,Uruguay,Spain,"Estadio Akron, Zapopan",6,1-0,1,0,0.0632234,6.32%
+66,H,2026-06-26,Uruguay,Spain,"Estadio Akron, Zapopan",7,0-3,0,3,0.06274427,6.27%
+66,H,2026-06-26,Uruguay,Spain,"Estadio Akron, Zapopan",8,1-3,1,3,0.04672999,4.67%
+66,H,2026-06-26,Uruguay,Spain,"Estadio Akron, Zapopan",9,2-1,2,1,0.04328723,4.33%
+66,H,2026-06-26,Uruguay,Spain,"Estadio Akron, Zapopan",10,2-2,2,2,0.03361392,3.36%
+67,L,2026-06-27,Panama,England,"MetLife Stadium, East Rutherford",1,0-1,0,1,0.14338553,14.34%
+67,L,2026-06-27,Panama,England,"MetLife Stadium, East Rutherford",2,0-2,0,2,0.1274844,12.75%
+67,L,2026-06-27,Panama,England,"MetLife Stadium, East Rutherford",3,1-1,1,1,0.12211131,12.21%
+67,L,2026-06-27,Panama,England,"MetLife Stadium, East Rutherford",4,0-0,0,0,0.10470502,10.47%
+67,L,2026-06-27,Panama,England,"MetLife Stadium, East Rutherford",5,1-2,1,2,0.09160719,9.16%
+67,L,2026-06-27,Panama,England,"MetLife Stadium, East Rutherford",6,0-3,0,3,0.07013457,7.01%
+67,L,2026-06-27,Panama,England,"MetLife Stadium, East Rutherford",7,1-0,1,0,0.05616052,5.62%
+67,L,2026-06-27,Panama,England,"MetLife Stadium, East Rutherford",8,1-3,1,3,0.05039699,5.04%
+67,L,2026-06-27,Panama,England,"MetLife Stadium, East Rutherford",9,2-1,2,1,0.03988464,3.99%
+67,L,2026-06-27,Panama,England,"MetLife Stadium, East Rutherford",10,2-2,2,2,0.03291335,3.29%
+68,L,2026-06-27,Croatia,Ghana,"Lincoln Financial Field, Philadelphia",1,2-0,2,0,0.15790029,15.79%
+68,L,2026-06-27,Croatia,Ghana,"Lincoln Financial Field, Philadelphia",2,1-0,1,0,0.13052581,13.05%
+68,L,2026-06-27,Croatia,Ghana,"Lincoln Financial Field, Philadelphia",3,3-0,3,0,0.12069797,12.07%
+68,L,2026-06-27,Croatia,Ghana,"Lincoln Financial Field, Philadelphia",4,2-1,2,1,0.08240651,8.24%
+68,L,2026-06-27,Croatia,Ghana,"Lincoln Financial Field, Philadelphia",5,1-1,1,1,0.07905801,7.91%
+68,L,2026-06-27,Croatia,Ghana,"Lincoln Financial Field, Philadelphia",6,4-0,4,0,0.06919557,6.92%
+68,L,2026-06-27,Croatia,Ghana,"Lincoln Financial Field, Philadelphia",7,0-0,0,0,0.06724032,6.72%
+68,L,2026-06-27,Croatia,Ghana,"Lincoln Financial Field, Philadelphia",8,3-1,3,1,0.06299101,6.30%
+68,L,2026-06-27,Croatia,Ghana,"Lincoln Financial Field, Philadelphia",9,4-1,4,1,0.03611244,3.61%
+68,L,2026-06-27,Croatia,Ghana,"Lincoln Financial Field, Philadelphia",10,5-0,5,0,0.03173559,3.17%
+69,J,2026-06-27,Algeria,Austria,"Arrowhead Stadium, Kansas City",1,1-1,1,1,0.14695342,14.70%
+69,J,2026-06-27,Algeria,Austria,"Arrowhead Stadium, Kansas City",2,0-0,0,0,0.1225567,12.26%
+69,J,2026-06-27,Algeria,Austria,"Arrowhead Stadium, Kansas City",3,0-1,0,1,0.11327547,11.33%
+69,J,2026-06-27,Algeria,Austria,"Arrowhead Stadium, Kansas City",4,1-0,1,0,0.10183877,10.18%
+69,J,2026-06-27,Algeria,Austria,"Arrowhead Stadium, Kansas City",5,1-2,1,2,0.07746373,7.75%
+69,J,2026-06-27,Algeria,Austria,"Arrowhead Stadium, Kansas City",6,0-2,0,2,0.07342852,7.34%
+69,J,2026-06-27,Algeria,Austria,"Arrowhead Stadium, Kansas City",7,2-1,2,1,0.07046779,7.05%
+69,J,2026-06-27,Algeria,Austria,"Arrowhead Stadium, Kansas City",8,2-0,2,0,0.06076441,6.08%
+69,J,2026-06-27,Algeria,Austria,"Arrowhead Stadium, Kansas City",9,2-2,2,2,0.04086035,4.09%
+69,J,2026-06-27,Algeria,Austria,"Arrowhead Stadium, Kansas City",10,1-3,1,3,0.02994461,2.99%
+70,J,2026-06-27,Jordan,Argentina,"AT&T Stadium, Arlington",1,0-2,0,2,0.15058952,15.06%
+70,J,2026-06-27,Jordan,Argentina,"AT&T Stadium, Arlington",2,0-1,0,1,0.13667159,13.67%
+70,J,2026-06-27,Jordan,Argentina,"AT&T Stadium, Arlington",3,0-3,0,3,0.10413029,10.41%
+70,J,2026-06-27,Jordan,Argentina,"AT&T Stadium, Arlington",4,1-1,1,1,0.09364539,9.36%
+70,J,2026-06-27,Jordan,Argentina,"AT&T Stadium, Arlington",5,1-2,1,2,0.08830134,8.83%
+70,J,2026-06-27,Jordan,Argentina,"AT&T Stadium, Arlington",6,0-0,0,0,0.07850025,7.85%
+70,J,2026-06-27,Jordan,Argentina,"AT&T Stadium, Arlington",7,1-3,1,3,0.06105899,6.11%
+70,J,2026-06-27,Jordan,Argentina,"AT&T Stadium, Arlington",8,0-4,0,4,0.05400334,5.40%
+70,J,2026-06-27,Jordan,Argentina,"AT&T Stadium, Arlington",9,1-0,1,0,0.03252516,3.25%
+70,J,2026-06-27,Jordan,Argentina,"AT&T Stadium, Arlington",10,1-4,1,4,0.031666,3.17%
+71,K,2026-06-27,Colombia,Portugal,"Hard Rock Stadium, Miami Gardens",1,1-1,1,1,0.1460071,14.60%
+71,K,2026-06-27,Colombia,Portugal,"Hard Rock Stadium, Miami Gardens",2,0-0,0,0,0.12114757,12.11%
+71,K,2026-06-27,Colombia,Portugal,"Hard Rock Stadium, Miami Gardens",3,1-0,1,0,0.11721378,11.72%
+71,K,2026-06-27,Colombia,Portugal,"Hard Rock Stadium, Miami Gardens",4,0-1,0,1,0.09645807,9.65%
+71,K,2026-06-27,Colombia,Portugal,"Hard Rock Stadium, Miami Gardens",5,2-1,2,1,0.08027892,8.03%
+71,K,2026-06-27,Colombia,Portugal,"Hard Rock Stadium, Miami Gardens",6,2-0,2,0,0.07892016,7.89%
+71,K,2026-06-27,Colombia,Portugal,"Hard Rock Stadium, Miami Gardens",7,1-2,1,2,0.06750949,6.75%
+71,K,2026-06-27,Colombia,Portugal,"Hard Rock Stadium, Miami Gardens",8,0-2,0,2,0.05581033,5.58%
+71,K,2026-06-27,Colombia,Portugal,"Hard Rock Stadium, Miami Gardens",9,2-2,2,2,0.04083053,4.08%
+71,K,2026-06-27,Colombia,Portugal,"Hard Rock Stadium, Miami Gardens",10,3-1,3,1,0.03236909,3.24%
+72,K,2026-06-27,DR Congo,Uzbekistan,"Mercedes-Benz Stadium, Atlanta",1,1-1,1,1,0.14604079,14.60%
+72,K,2026-06-27,DR Congo,Uzbekistan,"Mercedes-Benz Stadium, Atlanta",2,0-0,0,0,0.12390541,12.39%
+72,K,2026-06-27,DR Congo,Uzbekistan,"Mercedes-Benz Stadium, Atlanta",3,0-1,0,1,0.12047053,12.05%
+72,K,2026-06-27,DR Congo,Uzbekistan,"Mercedes-Benz Stadium, Atlanta",4,1-0,1,0,0.09653977,9.65%
+72,K,2026-06-27,DR Congo,Uzbekistan,"Mercedes-Benz Stadium, Atlanta",5,0-2,0,2,0.08084794,8.08%
+72,K,2026-06-27,DR Congo,Uzbekistan,"Mercedes-Benz Stadium, Atlanta",6,1-2,1,2,0.08025398,8.03%
+72,K,2026-06-27,DR Congo,Uzbekistan,"Mercedes-Benz Stadium, Atlanta",7,2-1,2,1,0.06589449,6.59%
+72,K,2026-06-27,DR Congo,Uzbekistan,"Mercedes-Benz Stadium, Atlanta",8,2-0,2,0,0.05450471,5.45%
+72,K,2026-06-27,DR Congo,Uzbekistan,"Mercedes-Benz Stadium, Atlanta",9,2-2,2,2,0.03983219,3.98%
+72,K,2026-06-27,DR Congo,Uzbekistan,"Mercedes-Benz Stadium, Atlanta",10,0-3,0,3,0.03258088,3.26%
