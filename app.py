@@ -34,7 +34,8 @@ st.set_page_config(
 
 
 @st.cache_data(show_spinner=False)
-def get_data() -> object:
+def get_data(cache_version: str = "score-distribution-v2") -> object:
+    _ = cache_version
     return load_data_bundle(DATA_DIR)
 
 
@@ -134,8 +135,17 @@ def build_score_pie_data(score_distributions: pd.DataFrame, match_id: int, top_n
     return pie_data
 
 
+def score_distribution_source(data) -> pd.DataFrame:
+    if hasattr(data, "score_distributions"):
+        return data.score_distributions
+    path = DATA_DIR / "group_stage_score_distribution_long.csv"
+    if not path.exists():
+        return pd.DataFrame(columns=["match_id", "score", "probability"])
+    return pd.read_csv(path)
+
+
 def show_score_distribution(data, match_id: int) -> None:
-    pie_data = build_score_pie_data(data.score_distributions, match_id=match_id, top_n=8)
+    pie_data = build_score_pie_data(score_distribution_source(data), match_id=match_id, top_n=8)
     if pie_data.empty:
         st.info("暂无该场比赛的比分概率分布数据。")
         return
