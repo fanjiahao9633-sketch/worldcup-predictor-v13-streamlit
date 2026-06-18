@@ -7,12 +7,15 @@ import pydeck as pdk
 import streamlit as st
 
 from data_model import (
+    VERSION_CONFIGS,
     all_teams,
     display_matches,
     filter_matches,
     format_percent,
     load_data_bundle,
     match_option,
+    model_columns,
+    model_label,
     probability_bar_data,
     result_label,
     risk_tier,
@@ -26,7 +29,7 @@ ASSET_DIR = BASE_DIR / "assets"
 
 
 st.set_page_config(
-    page_title="World Cup Predictor v1.3",
+    page_title="World Cup Predictor",
     page_icon="⚽",
     layout="wide",
     initial_sidebar_state="expanded",
@@ -34,9 +37,9 @@ st.set_page_config(
 
 
 @st.cache_data(show_spinner=False)
-def get_data(cache_version: str = "score-distribution-v2") -> object:
+def get_data(version_key: str, cache_version: str = "score-distribution-v3") -> object:
     _ = cache_version
-    return load_data_bundle(DATA_DIR)
+    return load_data_bundle(DATA_DIR, version_key=version_key)
 
 
 def inject_style() -> None:
@@ -191,12 +194,12 @@ def show_score_distribution(data, match_id: int) -> None:
         )
 
 
-def page_header() -> None:
+def page_header(data) -> None:
     st.markdown(
-        """
+        f"""
         <div class="hero">
-            <h1>World Cup Predictor v1.3 环境增强交互版</h1>
-            <p>基于 v1.2 融合结果叠加比赛地环境、天气、旅途和休息因素，展示 2026 世界杯小组赛与锦标赛模拟结果。</p>
+            <h1>World Cup Predictor {data.version_label}</h1>
+            <p>{data.version_description}</p>
         </div>
         """,
         unsafe_allow_html=True,
@@ -205,11 +208,12 @@ def page_header() -> None:
 
 def show_overview(data) -> None:
     matches = data.matches
+    columns = model_columns(matches)
     stadiums = stadium_distribution(matches)
     top_champion = data.champions.iloc[0]
     high_risk_count = int((data.upset_risks["upset_risk_score"] >= 0.42).sum())
     biggest_change = data.probability_changes.iloc[0]
-    draw_leader = matches.sort_values("P_Draw_v13_env", ascending=False).iloc[0]
+    draw_leader = matches.sort_values(columns["draw"], ascending=False).iloc[0]
     metric_tiles(
         [
             ("小组赛比赛", f"{len(matches)} 场"),
@@ -277,7 +281,7 @@ def show_overview(data) -> None:
         st.pydeck_chart(deck, use_container_width=True, height=350)
         st.caption("蓝色：美国；红色：加拿大；绿色：墨西哥。点越大表示承办小组赛场次越多。")
 
-    st.subheader("v1.3 重点信号")
+    st.subheader(f"{model_label(matches)} 重点信号")
     signals = pd.DataFrame(
         [
             {
@@ -289,7 +293,7 @@ def show_overview(data) -> None:
             {
                 "类型": "最高平局概率",
                 "比赛": f"{draw_leader['home_team']} vs {draw_leader['away_team']}",
-                "数值": format_percent(draw_leader["P_Draw_v13_env"]),
+                "数值": format_percent(draw_leader[columns["draw"]]),
                 "说明": draw_leader["environment_adjustment_reason"],
             },
             {
@@ -305,9 +309,10 @@ def show_overview(data) -> None:
 
 def show_matches(data) -> None:
     matches = data.matches
+    columns = model_columns(matches)
     groups = ["全部"] + sorted(matches["group"].dropna().astype(str).unique().tolist())
     teams = ["全部"] + all_teams(matches)
-    confidence_levels = ["全部"] + sorted(matches["confidence_level_v13_env"].dropna().astype(str).unique().tolist())
+    confidence_levels = ["全部"] + sorted(matches[columns["confidence"]].dropna().astype(str).unique().tolist())
 
     col_group, col_team, col_conf = st.columns(3)
     with col_group:
@@ -330,16 +335,16 @@ def show_matches(data) -> None:
     st.subheader(f"{row['home_team']} vs {row['away_team']}")
     metric_tiles(
         [
-            ("v1.3 判断", result_label(row["predicted_result_v13_env"])),
-            ("主胜", format_percent(row["P_HomeWin_v13_env"])),
-            ("平局", format_percent(row["P_Draw_v13_env"])),
-            ("客胜", format_percent(row["P_AwayWin_v13_env"])),
+            (f"{model_label(row)} 判断", result_label(row[columns["prediction"]])),
+            ("主胜", format_percent(row[columns["home"]])),
+            ("平局", format_percent(row[columns["draw"]])),
+            ("客胜", format_percent(row[columns["away"]])),
         ]
     )
 
     chart_col, info_col = st.columns([1, 1])
     with chart_col:
-        st.caption("v1.2 与 v1.3 环境增强概率对比")
+        st.caption(f"v1.2、v1.3 与 {model_label(row)} 概率对比")
         st.bar_chart(probability_bar_data(row), height=320)
     with info_col:
         details = pd.DataFrame(
@@ -438,17 +443,19 @@ def show_tournament(data) -> None:
         )
     with tab_delta:
         delta = data.champion_changes.copy()
-        for column in ["P_Champion_v13_env", "P_Champion_exp15_base", "delta_P_Champion"]:
+        current_column = "P_Champion_v14_live" if data.version_key == "v1_4_round1_live" else "P_Champion_v13_env"
+        benchmark_column = data.config.benchmark_champion_column
+        for column in [current_column, benchmark_column, "delta_P_Champion"]:
             delta[column] = delta[column].map(format_percent)
         st.dataframe(
             delta[
-                ["team", "group", "P_Champion_v13_env", "P_Champion_exp15_base", "delta_P_Champion"]
+                ["team", "group", current_column, benchmark_column, "delta_P_Champion"]
             ].rename(
                 columns={
                     "team": "球队",
                     "group": "小组",
-                    "P_Champion_v13_env": "v1.3夺冠",
-                    "P_Champion_exp15_base": "前版夺冠",
+                    current_column: f"{model_label(data.matches)}夺冠",
+                    benchmark_column: data.config.benchmark_champion_label,
                     "delta_P_Champion": "变化",
                 }
             ),
@@ -462,21 +469,21 @@ def show_data_notes(data) -> None:
     st.subheader("发布包内容")
     files = pd.DataFrame(
         [
-            ("小组赛环境修正预测", "group_stage_v1_3_environment_adjusted_predictions.csv", len(data.matches)),
-            ("冠军概率", "champion_probabilities_v1_3_environment.csv", len(data.champions)),
-            ("阶段晋级概率", "team_stage_probabilities_v1_3_environment.csv", len(data.stage_probabilities)),
+            ("小组赛预测", data.config.matches_file, len(data.matches)),
+            ("冠军概率", data.config.champions_file, len(data.champions)),
+            ("阶段晋级概率", data.config.stages_file, len(data.stage_probabilities)),
             ("环境爆冷风险", "top20_environment_upset_risk_matches.csv", len(data.upset_risks)),
-            ("概率变化最大比赛", "top20_matches_largest_probability_change.csv", len(data.probability_changes)),
-            ("冠军概率版本变化", "champion_probability_change_vs_exp15.csv", len(data.champion_changes)),
+            ("概率变化最大比赛", data.config.probability_changes_file, len(data.probability_changes)),
+            ("冠军概率版本变化", data.config.champion_changes_file, len(data.champion_changes)),
             ("小组赛比分概率分布", "group_stage_score_distribution_long.csv", len(data.score_distributions)),
         ],
         columns=["内容", "文件", "行数"],
     )
     st.dataframe(files, hide_index=True, use_container_width=True)
     st.markdown(
-        """
+        f"""
         <p class="note">
-        v1.3 是环境因素增强展示版：它在 v1.2 融合小组赛概率基础上加入环境、天气、旅途和休息修正。
+        当前版本：{data.version_label}。比分概率分布仍沿用 v1.3 赛前分布；v1.4 中已完赛场次的胜平负概率按实际赛果锁定。
         本发布包不包含完整训练数据库，也不覆盖冻结的 v1.0 基础模型文件。
         </p>
         """,
@@ -486,16 +493,18 @@ def show_data_notes(data) -> None:
 
 def main() -> None:
     inject_style()
-    data = get_data()
-    page_header()
+    version_options = {config.label: key for key, config in VERSION_CONFIGS.items()}
+    selected_label = st.sidebar.selectbox("数据版本", list(version_options.keys()), index=1)
+    data = get_data(version_options[selected_label])
+    page_header(data)
 
     view = st.sidebar.radio(
         "视图",
         ["总览", "小组赛", "爆冷风险", "冠军与晋级", "数据说明"],
         label_visibility="collapsed",
     )
-    st.sidebar.markdown("**版本**  \nWorld Cup Predictor v1.3")
-    st.sidebar.markdown("**数据日期**  \n2026-06-03")
+    st.sidebar.markdown(f"**版本**  \n{data.version_label}")
+    st.sidebar.markdown(f"**数据日期**  \n{data.data_date}")
 
     if view == "总览":
         show_overview(data)
