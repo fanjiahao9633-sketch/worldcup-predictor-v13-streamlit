@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import json
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -77,6 +78,29 @@ class DataBundle:
     champion_changes: pd.DataFrame
     score_distributions: pd.DataFrame
 
+
+@dataclass(frozen=True)
+class PipelineStep:
+    order: int
+    name: str
+    status: str
+    owner: str
+    input_data: str
+    output_data: str
+    check: str
+
+
+@dataclass(frozen=True)
+class DailyPipelineSnapshot:
+    version_label: str
+    data_date: str
+    completed_matches: int
+    remaining_matches: int
+    steps: pd.DataFrame
+    odds_watchlist: pd.DataFrame
+    risk_alerts: pd.DataFrame
+    latest_status: dict[str, object]
+    update_history: pd.DataFrame
 
 def _read_csv(data_dir: Path, file_name: str) -> pd.DataFrame:
     path = data_dir / file_name
@@ -340,3 +364,283 @@ def probability_bar_data(row: pd.Series) -> pd.DataFrame:
     if "P_HomeWin_v14_live" in row.index:
         data["v1.4首轮后"] = [row["P_HomeWin_v14_live"], row["P_Draw_v14_live"], row["P_AwayWin_v14_live"]]
     return pd.DataFrame(data).set_index("结果")
+
+
+def completed_match_count(matches: pd.DataFrame) -> int:
+    if "match_status" in matches.columns:
+        return int((matches["match_status"].astype(str) == "completed").sum())
+    return 0
+
+
+def remaining_match_count(matches: pd.DataFrame) -> int:
+    if "match_status" in matches.columns:
+        return int((matches["match_status"].astype(str) != "completed").sum())
+    return int(len(matches))
+
+
+def _pipeline_status(done: bool, waiting_label: str = "待更新") -> str:
+    return "已就绪" if done else waiting_label
+
+
+def build_pipeline_steps(data: DataBundle, odds_available: bool = False) -> pd.DataFrame:
+    completed = completed_match_count(data.matches)
+    remaining = remaining_match_count(data.matches)
+    version_is_live = data.version_key != "v1_3"
+    steps = [
+        PipelineStep(
+            1,
+            "赛果入库",
+            _pipeline_status(completed > 0, "等待赛果"),
+            "数据复核",
+            "reviewed_results.csv / 官方比分源",
+            "completed match rows",
+            "match_id 唯一，比分非空，已完赛不重复入库",
+        ),
+        PipelineStep(
+            2,
+            "模型更新",
+            _pipeline_status(version_is_live, "使用赛前版"),
+            "建模脚本",
+            "已入库赛果 + v1.3 基线预测",
+            data.config.matches_file,
+            f"已完赛 {completed} 场锁定，未赛 {remaining} 场概率和为 1",
+        ),
+        PipelineStep(
+            3,
+            "赔率对照",
+            _pipeline_status(odds_available, "等待赔率"),
+            "赔率录入",
+            "odds_snapshot.csv / 手工上传赔率表",
+            "model fair odds + market edge",
+            "去水后隐含概率与模型概率逐项对照",
+        ),
+        PipelineStep(
+            4,
+            "投注风险提示",
+            _pipeline_status(remaining > 0, "无未赛场次"),
+            "风险规则",
+            "模型概率 + 赔率差 + 爆冷/平局信号",
+            "risk_alerts",
+            "只提示风险与分歧，不给出保证收益结论",
+        ),
+    ]
+    return pd.DataFrame([step.__dict__ for step in steps])
+
+
+def load_odds_snapshot(data_dir: Path) -> pd.DataFrame:
+    path = data_dir / "odds_snapshot.csv"
+    if not path.exists():
+        return pd.DataFrame(
+            columns=[
+                "match_id",
+                "bookmaker",
+                "snapshot_time",
+                "market_home_odds",
+                "market_draw_odds",
+                "market_away_odds",
+            ]
+        )
+    return pd.read_csv(path)
+
+
+def _decimal_odds(probability: object) -> float | None:
+    number = pd.to_numeric(probability, errors="coerce")
+    if pd.isna(number) or float(number) <= 0:
+        return None
+    return round(1.0 / float(number), 2)
+
+
+def _implied_probability(odds: object) -> float | None:
+    number = pd.to_numeric(odds, errors="coerce")
+    if pd.isna(number) or float(number) <= 1.0:
+        return None
+    return 1.0 / float(number)
+
+
+def _risk_reason(row: pd.Series, columns: dict[str, str], edge: float | None) -> str:
+    reasons: list[str] = []
+    confidence = str(row.get(columns["confidence"], ""))
+    draw_prob = pd.to_numeric(row.get(columns["draw"]), errors="coerce")
+    max_prob = pd.to_numeric(row.get(columns["max_probability"]), errors="coerce")
+    if confidence == "Low" or (pd.notna(max_prob) and float(max_prob) < 0.48):
+        reasons.append("模型置信度低")
+    if pd.notna(draw_prob) and float(draw_prob) >= 0.32:
+        reasons.append("平局概率偏高")
+    if edge is None:
+        reasons.append("缺少市场赔率")
+    elif edge < -0.03:
+        reasons.append("市场赔率隐含概率高于模型")
+    elif edge > 0.05:
+        reasons.append("模型与市场存在正向分歧，需复核新闻面")
+    if not reasons:
+        reasons.append("常规关注")
+    return "；".join(reasons)
+
+
+def build_odds_watchlist(matches: pd.DataFrame, odds: pd.DataFrame | None = None, limit: int = 20) -> pd.DataFrame:
+    columns = model_columns(matches)
+    active = matches.copy()
+    if "match_status" in active.columns:
+        active = active[active["match_status"].astype(str) != "completed"].copy()
+    active = active.sort_values(["date", "match_id"]).head(limit).copy()
+    if active.empty:
+        return pd.DataFrame()
+
+    odds_frame = odds.copy() if odds is not None else pd.DataFrame()
+    if not odds_frame.empty and "match_id" in odds_frame.columns:
+        active = active.merge(odds_frame, on="match_id", how="left")
+    else:
+        for column in ["bookmaker", "snapshot_time", "market_home_odds", "market_draw_odds", "market_away_odds"]:
+            active[column] = pd.NA
+
+    rows = []
+    for _, row in active.iterrows():
+        outcomes = [
+            ("主胜", columns["home"], "market_home_odds"),
+            ("平局", columns["draw"], "market_draw_odds"),
+            ("客胜", columns["away"], "market_away_odds"),
+        ]
+        best = max(outcomes, key=lambda item: float(pd.to_numeric(row.get(item[1]), errors="coerce") or 0.0))
+        model_prob = float(pd.to_numeric(row.get(best[1]), errors="coerce"))
+        implied = _implied_probability(row.get(best[2]))
+        edge = None if implied is None else model_prob - implied
+        rows.append(
+            {
+                "match_id": int(row["match_id"]),
+                "date": row.get("date", ""),
+                "match": f"{row['home_team']} vs {row['away_team']}",
+                "model_pick": best[0],
+                "model_probability": model_prob,
+                "model_fair_odds": _decimal_odds(model_prob),
+                "market_odds": row.get(best[2]),
+                "market_edge": edge,
+                "bookmaker": row.get("bookmaker"),
+                "snapshot_time": row.get("snapshot_time"),
+                "risk_reason": _risk_reason(row, columns, edge),
+            }
+        )
+    return pd.DataFrame(rows)
+
+
+def build_risk_alerts(matches: pd.DataFrame, odds_watchlist: pd.DataFrame, limit: int = 12) -> pd.DataFrame:
+    if odds_watchlist.empty:
+        return odds_watchlist
+    alerts = odds_watchlist.copy()
+    alerts["abs_market_edge"] = pd.to_numeric(alerts["market_edge"], errors="coerce").abs()
+    alerts["risk_score"] = 0.0
+    alerts.loc[alerts["risk_reason"].astype(str).str.contains("置信度低"), "risk_score"] += 0.35
+    alerts.loc[alerts["risk_reason"].astype(str).str.contains("平局概率偏高"), "risk_score"] += 0.25
+    alerts.loc[alerts["market_edge"].isna(), "risk_score"] += 0.20
+    alerts["risk_score"] += alerts["abs_market_edge"].fillna(0.0).clip(upper=0.20)
+    return alerts.sort_values(["risk_score", "date", "match_id"], ascending=[False, True, True]).head(limit).reset_index(drop=True)
+
+
+def format_daily_pipeline_table(frame: pd.DataFrame) -> pd.DataFrame:
+    if frame.empty:
+        return frame
+    display = frame.copy()
+    rename_map = {
+        "order": "顺序",
+        "name": "环节",
+        "status": "状态",
+        "owner": "责任侧",
+        "input_data": "输入",
+        "output_data": "输出",
+        "check": "校验口径",
+    }
+    return display.rename(columns=rename_map)[list(rename_map.values())]
+
+
+def format_odds_watchlist(frame: pd.DataFrame) -> pd.DataFrame:
+    if frame.empty:
+        return frame
+    display = frame.copy()
+    display["model_probability"] = display["model_probability"].map(format_percent)
+    display["market_edge"] = display["market_edge"].map(lambda value: "-" if pd.isna(value) else format_percent(value))
+    display["model_fair_odds"] = display["model_fair_odds"].map(lambda value: "-" if pd.isna(value) else f"{float(value):.2f}")
+    display["market_odds"] = display["market_odds"].map(lambda value: "-" if pd.isna(value) else f"{float(value):.2f}")
+    return display.rename(
+        columns={
+            "match_id": "场次",
+            "date": "日期",
+            "match": "比赛",
+            "model_pick": "模型倾向",
+            "model_probability": "模型概率",
+            "model_fair_odds": "模型公平赔率",
+            "market_odds": "市场赔率",
+            "market_edge": "模型-市场概率差",
+            "risk_reason": "提示",
+        }
+    )[
+        ["场次", "日期", "比赛", "模型倾向", "模型概率", "模型公平赔率", "市场赔率", "模型-市场概率差", "提示"]
+    ]
+
+
+def load_daily_update_status(data_dir: Path) -> dict[str, object]:
+    path = data_dir / "daily_update_status.json"
+    if not path.exists():
+        return {
+            "status": "unknown",
+            "message": "No daily update status has been published yet.",
+            "started_at": "",
+            "finished_at": "",
+            "pushed_to_online": False,
+        }
+    try:
+        return json.loads(path.read_text(encoding="utf-8-sig"))
+    except Exception as exc:
+        return {
+            "status": "invalid",
+            "message": f"Could not read daily update status: {exc}",
+            "started_at": "",
+            "finished_at": "",
+            "pushed_to_online": False,
+        }
+
+
+def load_daily_update_history(data_dir: Path) -> pd.DataFrame:
+    path = data_dir / "daily_update_history.csv"
+    columns = ["run_date", "started_at", "finished_at", "status", "message", "pushed_to_online", "commit_hash"]
+    if not path.exists():
+        return pd.DataFrame(columns=columns)
+    history = pd.read_csv(path)
+    for column in columns:
+        if column not in history.columns:
+            history[column] = ""
+    return history[columns].sort_values("finished_at", ascending=False).reset_index(drop=True)
+
+
+def format_update_history(frame: pd.DataFrame) -> pd.DataFrame:
+    if frame.empty:
+        return frame
+    display = frame.copy()
+    display["pushed_to_online"] = display["pushed_to_online"].map(lambda value: "是" if str(value).lower() == "true" else "否")
+    return display.rename(
+        columns={
+            "run_date": "运行日期",
+            "started_at": "开始时间",
+            "finished_at": "完成时间",
+            "status": "状态",
+            "message": "说明",
+            "pushed_to_online": "已同步线上",
+            "commit_hash": "提交号",
+        }
+    )
+
+def build_daily_pipeline_snapshot(data: DataBundle, data_dir: Path) -> DailyPipelineSnapshot:
+    odds = load_odds_snapshot(data_dir)
+    odds_watchlist = build_odds_watchlist(data.matches, odds=odds)
+    risk_alerts = build_risk_alerts(data.matches, odds_watchlist)
+    latest_status = load_daily_update_status(data_dir)
+    update_history = load_daily_update_history(data_dir)
+    return DailyPipelineSnapshot(
+        version_label=data.version_label,
+        data_date=data.data_date,
+        completed_matches=completed_match_count(data.matches),
+        remaining_matches=remaining_match_count(data.matches),
+        steps=build_pipeline_steps(data, odds_available=not odds.empty),
+        odds_watchlist=odds_watchlist,
+        risk_alerts=risk_alerts,
+        latest_status=latest_status,
+        update_history=update_history,
+    )

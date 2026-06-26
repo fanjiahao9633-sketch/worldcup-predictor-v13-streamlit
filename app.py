@@ -8,10 +8,14 @@ import streamlit as st
 
 from data_model import (
     VERSION_CONFIGS,
+    build_daily_pipeline_snapshot,
     all_teams,
     display_matches,
     filter_matches,
+    format_daily_pipeline_table,
     format_percent,
+    format_update_history,
+    format_odds_watchlist,
     load_data_bundle,
     match_option,
     model_columns,
@@ -465,6 +469,58 @@ def show_tournament(data) -> None:
         )
 
 
+def show_daily_pipeline(data) -> None:
+    snapshot = build_daily_pipeline_snapshot(data, DATA_DIR)
+    st.subheader("每日自动流水线")
+    metric_tiles(
+        [
+            ("数据版本", snapshot.version_label),
+            ("数据日期", snapshot.data_date),
+            ("已入库赛果", f"{snapshot.completed_matches} 场"),
+            ("待预测比赛", f"{snapshot.remaining_matches} 场"),
+        ]
+    )
+
+    latest = snapshot.latest_status
+    status_text = str(latest.get("status", "unknown"))
+    finished_at = str(latest.get("finished_at", ""))
+    pushed = "是" if str(latest.get("pushed_to_online", False)).lower() == "true" else "否"
+    metric_tiles(
+        [
+            ("最近更新状态", status_text),
+            ("最近完成时间", finished_at or "-"),
+            ("线上同步", pushed),
+            ("记录条数", f"{len(snapshot.update_history)} 条"),
+        ]
+    )
+
+    st.markdown("#### 赛果入库 → 模型更新 → 赔率对照 → 投注风险提示")
+    st.dataframe(format_daily_pipeline_table(snapshot.steps), hide_index=True, use_container_width=True, height=260)
+
+    odds_tab, risk_tab, history_tab = st.tabs(["赔率对照", "投注风险提示", "更新记录"])
+    with odds_tab:
+        st.caption("市场赔率可通过 web_app/data/odds_snapshot.csv 接入；未接入时先展示模型公平赔率，作为每日录入模板。")
+        odds_table = format_odds_watchlist(snapshot.odds_watchlist)
+        if odds_table.empty:
+            st.info("当前没有未赛场次需要对照。")
+        else:
+            st.dataframe(odds_table, hide_index=True, use_container_width=True, height=430)
+    with risk_tab:
+        alerts = format_odds_watchlist(snapshot.risk_alerts)
+        if alerts.empty:
+            st.info("当前没有风险提示。")
+        else:
+            st.dataframe(alerts, hide_index=True, use_container_width=True, height=430)
+            st.caption("风险提示用于识别模型不确定、平局偏高、赔率缺失或模型/市场分歧较大的比赛，不构成投注建议。")
+    with history_tab:
+        history = format_update_history(snapshot.update_history)
+        if history.empty:
+            st.info("还没有发布到网站的数据更新记录。")
+        else:
+            st.dataframe(history, hide_index=True, use_container_width=True, height=360)
+            st.caption(str(latest.get("message", "")))
+
+
 def show_data_notes(data) -> None:
     st.subheader("发布包内容")
     files = pd.DataFrame(
@@ -500,13 +556,15 @@ def main() -> None:
 
     view = st.sidebar.radio(
         "视图",
-        ["总览", "小组赛", "爆冷风险", "冠军与晋级", "数据说明"],
+        ["每日流水线", "总览", "小组赛", "爆冷风险", "冠军与晋级", "数据说明"],
         label_visibility="collapsed",
     )
     st.sidebar.markdown(f"**版本**  \n{data.version_label}")
     st.sidebar.markdown(f"**数据日期**  \n{data.data_date}")
 
-    if view == "总览":
+    if view == "每日流水线":
+        show_daily_pipeline(data)
+    elif view == "总览":
         show_overview(data)
     elif view == "小组赛":
         show_matches(data)

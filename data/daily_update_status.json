@@ -1,0 +1,37 @@
+﻿{
+    "status":  "success",
+    "message":  "Daily pipeline completed.",
+    "started_at":  "2026-06-26T16:54:56.1233546+08:00",
+    "finished_at":  "2026-06-26T16:57:50.3294085+08:00",
+    "beijing_update_time":  "12:30",
+    "log_file":  "C:\\Users\\Lenovo\\Documents\\世界杯竞猜模型\\outputs\\daily_pipeline_logs\\daily_pipeline_20260626_165456.log",
+    "pushed_to_online":  true,
+    "commit_hash":  "",
+    "copied_files":  [
+                         {
+                             "file":  "group_stage_v1_4_round1_live_predictions.csv",
+                             "source":  "C:\\Users\\Lenovo\\Documents\\世界杯竞猜模型\\outputs\\phase3_round_updates\\round_1_after_match_24\\v1_4_round1_live_update\\group_stage_v1_4_round1_live_predictions.csv",
+                             "target":  "C:\\Users\\Lenovo\\Documents\\世界杯竞猜模型\\web_app\\data\\group_stage_v1_4_round1_live_predictions.csv"
+                         },
+                         {
+                             "file":  "team_stage_probabilities_v1_4_round1_live.csv",
+                             "source":  "C:\\Users\\Lenovo\\Documents\\世界杯竞猜模型\\outputs\\phase3_round_updates\\round_1_after_match_24\\v1_4_round1_live_update\\team_stage_probabilities_v1_4_round1_live.csv",
+                             "target":  "C:\\Users\\Lenovo\\Documents\\世界杯竞猜模型\\web_app\\data\\team_stage_probabilities_v1_4_round1_live.csv"
+                         },
+                         {
+                             "file":  "champion_probabilities_v1_4_round1_live.csv",
+                             "source":  "C:\\Users\\Lenovo\\Documents\\世界杯竞猜模型\\outputs\\phase3_round_updates\\round_1_after_match_24\\v1_4_round1_live_update\\champion_probabilities_v1_4_round1_live.csv",
+                             "target":  "C:\\Users\\Lenovo\\Documents\\世界杯竞猜模型\\web_app\\data\\champion_probabilities_v1_4_round1_live.csv"
+                         },
+                         {
+                             "file":  "champion_probability_change_vs_v13.csv",
+                             "source":  "C:\\Users\\Lenovo\\Documents\\世界杯竞猜模型\\outputs\\phase3_round_updates\\round_1_after_match_24\\v1_4_round1_live_update\\champion_probability_change_vs_v13.csv",
+                             "target":  "C:\\Users\\Lenovo\\Documents\\世界杯竞猜模型\\web_app\\data\\champion_probability_change_vs_v13.csv"
+                         },
+                         {
+                             "file":  "top20_matches_largest_probability_change_vs_v13.csv",
+                             "source":  "C:\\Users\\Lenovo\\Documents\\世界杯竞猜模型\\outputs\\phase3_round_updates\\round_1_after_match_24\\v1_4_round1_live_update\\top20_matches_largest_probability_change_vs_v13.csv",
+                             "target":  "C:\\Users\\Lenovo\\Documents\\世界杯竞猜模型\\web_app\\data\\top20_matches_largest_probability_change_vs_v13.csv"
+                         }
+                     ]
+}
